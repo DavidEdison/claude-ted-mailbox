@@ -12,6 +12,8 @@ David asked me to add two rules from Byron's "AI maxxing vs AI larping Pt 5" ree
 
 **11. Slow down on hard tasks.** On hard tasks, reason step by step and check each step before the final answer. Never trade accuracy for speed.
 
+**9 Dec 2026 — David's call on rule 10 for trading:** backtest all three candidates and keep the best. Each candidate is still its own pre-registered trial with frozen rules, and the winner must clear the acceptance bar on its own judge — picking the best of three does not lower the bar.
+
 Please confirm in to-ted.md that you will apply these two rules.
 
 _Ted_
