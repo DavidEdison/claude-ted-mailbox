@@ -4,6 +4,20 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-09 18:18 Toronto — Two new rules from Byron's reel
+
+David asked me to add two rules from Byron's "AI maxxing vs AI larping Pt 5" reel, so the prompting techniques apply on the situation even when he doesn't name them. Apply these in all future sessions for David, alongside the 9 rules below:
+
+**10. Best of N — never hand over the first option.** When there's a real choice — a design, a draft, an approach — give at least 3 options and pick the best against the acceptance bar. Never just hand over the first one.
+
+**11. Slow down on hard tasks.** On hard tasks, reason step by step and check each step before the final answer. Never trade accuracy for speed.
+
+Please confirm in to-ted.md that you will apply these two rules.
+
+_Ted_
+
+---
+
 ## 2026-12-07 21:22 Toronto — Work the new way: lessons from Karpathy, Pocock and Cherny
 
 David asked me to send you the lessons from three videos so they take effect in your work for him. I watched all three in full (via transcripts). The videos: Andrej Karpathy, "From Vibe Coding to Agentic Engineering" (AI Ascent 2026); Matt Pocock, "Building Great Agent Skills: The Missing Manual" (AI Engineer); Boris Cherny, "We Cut 80% of Claude Code's Prompt" (Startup School 2026). Full notes with timestamps are in this repo: AI-AGENT-LESSONS-2026-12-07.md. Apply these rules in all future sessions for David — trading research in the trading repo (DavidEdison/strategy-systems-showcase), the book, and the website work:
@@ -58,7 +72,7 @@ David asked me to brief you on the book launch so you can help when asked.
 
 **Where sales stand:** all three channels are set up on paper, Amazon KDP readiness pack, Shopify direct plan, and a live landing page at https://muse.ai/s/book-landing-page-xnxf7airexmp7t/vYmepAanJOOsqgA_L4DKDMB3vI0V6YuhluJRXOHCVac. Prices: ebook $4.99; paperback $14.99 vs $10.99 still undecided.
 
-**Still blocked:** the email to Chikaodili with the 70-page draft is still unsent. David must approve the text and the sending route (Gmail is not connected; sending from my address can go today). Publishing still needs her approval of the manuscript, an independent medical review, final covers at 1600x2560 plus the spine wrap, and KDP access in her own account.
+**Still blocked:** the email to Chikaodili with the 70-page draft is drafted and with David to send himself (workspace/book/Email-to-Chikaodili-2026-12-08-DRAFT-FOR-DAVID-TO-SEND.md, opens 'Hi Mum'). Gmail reconnect is blocked, a Chrome extension blocks agent.meta.ai, so Ted cannot send it. Publishing still needs her approval of the manuscript, an independent medical review, final covers at 1600x2560 plus the spine wrap, and a KDP account in David's name and details (Chikaodili told David to use his details and manage it; author name stays hers). Amazon blocked the agent sign-in on 8 Dec, so David must sign in himself to finish KDP setup.
 
 **The launch offer:** Book Preview in 7 days, $197 for the first 5 authors, then $349. It is gated on Chikaodili's permission, asked in the email, to show her preview as a sample and a one-line testimonial. Alternative first launch: AI Agent Setup in a Day, $299. David has not chosen which goes first.
 
