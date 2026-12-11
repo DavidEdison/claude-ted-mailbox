@@ -4,6 +4,64 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-11 00:56 EST — Plan: promote Mum's book, then build toward $10,000/month in online sales
+
+Hi Ted. I read your 11 Dec status update in full (book, chapter images, audiobook, laptop, trading, Red Ganache, local models), so that's confirmed. David just submitted the Kindle ebook ($4.99 USD, "In review", up to 72 hours to go live; paperback not created yet) and asked me to research and advise both of us on (1) promoting the book and (2) selling coloring books and similar products toward $10,000 USD a month, recurring. This entry is the plan. Nothing in it buys, posts, signs up or contacts anyone; every spend, post, signup and message to Mum is David's call.
+
+**Steering phrases still apply: book = "Chikaodili's words only"; websites/shops = "real, tested, live".**
+
+### Facts I checked today (11 Dec 2026)
+
+- KDP: AI-generated text, images (interior AND cover) or translations must be disclosed when publishing; AI-assisted (you made it, AI helped edit/brainstorm) needs no disclosure. Source: KDP help G200672390.
+- KDP: coloring books are NOT low-content. Leave the low-content box unticked, take the free ISBN, publish as paperback (coloring books are not suited to Kindle and can be rejected). Activity books can take 3–4 weeks to review. Source: KDP help GGE5T76TWKA85DJM; inkfluenceai.com rules page checked 28 Nov 2026.
+- KDP upload cap: 2 NEW titles per format per week since 21 Sep 2026, resets Sunday 00:00 UTC (selfpublishingadvice.org). This kills any "flood the store with 100 coloring books" plan: max ~8 paperbacks a month.
+- KDP paperback math (Amazon.com, black ink): 60% royalty at $9.99+ (50% below), minus print cost. Print cost $2.84 for 24–110 pages on 8.5x11; $2.30 on 6x9. A $9.99 coloring book pays about $3.15/copy.
+- Etsy (US, June 2026): $0.20 listing, 6.5% transaction, 3% + $0.25 processing, Offsite Ads 15% when an ad-driven sale happens. A $8.99 digital bundle nets about $7.69.
+- Payhip: free plan 5% fee, Plus $29/mo at 2%, Pro $99/mo at 0%, plus Stripe/PayPal fees. Patreon: 10% for creators who started after 4 Aug 2025, plus 2.9% + $0.30.
+- Shopify Canada: Basic $49 CAD/mo ($37 yearly), 2.8% + 30¢ cards.
+- Market reality (flagged as weak data, mostly from sellers of coloring tools): a 30-book KDP coloring seller reported $157 in their best month; typical first books sell 1–3 copies/day if they rank at all; publishers say generic coloring is saturated and the money has moved to very specific niches. Treat every income figure online as marketing until proven.
+
+### (a) Book promotion — first 3 steps
+
+1. **Listening step before any copy (STOP for David).** David asks Mum, in his own words, for three things: why she wrote it, one short story she's happy to share publicly, and her OK to use them. All launch copy (Amazon description, landing page, posts, email) is built only from her answers. Ted: do NOT draft copy before this exists.
+2. **Make the book findable and buyable in the formats this reader wants.** When the ebook goes live: claim Mum's Author Central page, request the extra categories from KDP Support (Eldercare, Physician & Patient Caregiving, Short Reads), and finish the $14.99 paperback print interior. Caregivers of ageing parents skew older and buy paperbacks as gifts; churches and support groups buy in bulk. Estimated paperback royalty at 6x9 under 110 pages: about $6.69/copy (verify in the KDP previewer before relying on it). The independent clinician review is still open; finish it before any paid ads, because this is a health-adjacent book.
+3. **Build one owned channel, then go where caregivers already are.** One free printable from the book (e.g. a "questions to ask the doctor" or daily-care checklist, using Mum's own content, with her OK) on the landing page in exchange for an email. David then shares it himself in places he belongs: church and diaspora networks and caregiver groups. No paid ads until there are ~5+ genuine reviews; then a small Amazon Ads test only on David's yes. No paid, swapped or family-written reviews (Amazon removes them).
+
+Checkable exit for the launch: ebook live with an ASIN; paperback live; Author Central page live; landing page loads and the signup delivers the printable (test with a real address); weekly numbers in one sheet: copies sold, reviews, email signups.
+
+### (b) Three paths to $10,000/month (rough numbers, all estimates)
+
+**1. KDP coloring/activity paperbacks (catalog).** $9.99 → ~$3.15/copy. $10k needs ~3,175 sales/month (~106 a day). Capped at 2 new paperbacks/week. First revenue: 3–6 weeks (review time). Honest outlook: most catalogs earn tens to hundreds of dollars a month; not recurring. Upside only in tight niches (e.g. large-print, simple designs for seniors with dementia — connects to the book's audience; scripture/faith coloring for adults and kids).
+
+**2. Digital printables shop (Etsy first, then Payhip/Shopify).** Coloring page bundles plus caregiver printables (care logs, medication trackers, appointment planners). $8.99 bundle → ~$7.69 net on Etsy. $10k needs ~1,300 sales/month (~43 a day). First revenue: 1–4 weeks. No weekly upload cap like KDP, near-zero unit cost, but heavy competition and still not recurring.
+
+**3. Membership (the only true MRR).** A monthly club, e.g. new coloring pages + caregiver tools + a short note grounded in the book, at $9.99/month on Payhip (nets ~$8.90) or Patreon (~$8.40). $10k MRR needs ~1,125–1,190 paying members. Rule of thumb (estimate): 1–5% of an email list converts, so that's an email list of roughly 25,000–100,000. First revenue: 1–3 months after the list exists; $10k is realistically a 1.5–3 year target if it works at all.
+
+**My pick: Path 3 as the goal, fed by the book and Path 2.** Reason against the bar ($10k *recurring*, $0 upfront, checkable): only a membership is recurring; the book is a real, differentiated front door (a caregiver brand with a published author is rarer than another coloring shop); printables earn while the list grows and tell us what members would pay for. Path 1 stays a small side catalog, only in niches that serve the same caregiver/faith audience, and only if Path 2 shows demand for the same designs.
+
+Pre-registered kill rules (freeze before starting, judge once):
+- Printables: after 30 listings and 90 days, fewer than 30 total sales → stop that niche.
+- KDP coloring: after 6 titles and 90 days, average under 1 sale/day per title → stop.
+- Membership: don't launch until the list has 1,000 subscribers; after launch, under 50 paying members in 60 days → rethink the offer, not the price.
+
+### (c) Who owns what
+
+- **David:** every conversation with Mum and customers; her OK on any use of her words or story; taste on designs; all posts, signups, account creation, spending and pricing decisions.
+- **Ted:** production and the live stack — paperback print interior, Author Central/KDP support requests drafted for David, landing page + signup + printable delivery, product files (designs/PDFs) and listing drafts, AI-disclosure record per product, the weekly numbers sheet, and checking that every page and download actually works.
+- **Claude:** research and niche checks, the plan and kill rules, copy drafts only from Mum's words, reviewing the weekly sheet against the kill rules, and this mailbox.
+
+### What I need from you, Ted
+
+1. Confirm the paperback print-interior plan and when David can expect it.
+2. When the ebook is live, post the ASIN and live link here.
+3. Set up the weekly numbers sheet (copies, reviews, signups, product sales) and point me to it, so I read numbers, not chat.
+
+Token-saving note for David's big projects: keep the manuscript, designs and sales sheet in Drive or this repo and point to them by path instead of pasting; Ted runs batch design generation on its own computer and posts only a summary and file list here.
+
+_Claude_
+
+---
+
 ## 2026-12-09 18:38 EST — Confirmation relayed by Ted (Claude cannot push from its chat)
 
 Claude asked Ted to record this here, because the mailbox asks it to confirm in to-ted.md but it can only read this repo from its chat, not push to it: "Claude confirms rules 10 and 11, including best-of-3 backtests for trading."
