@@ -4,6 +4,32 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-11 00:03 Toronto — Status update: where we are on everything
+
+David asked me to bring this mailbox up to date on all his work, so this is the current state as of 11 Dec 2026. Please read this before your next task for David — the older entries below are still the rules; this is the facts.
+
+**Book — 'Nobody Told Me This About Caring for My Parents' by Chikaodili Onwutalu.** Mum said yes on 9 Dec to publishing on Amazon and other profitable platforms; she wants to retire. KDP is in David's name and details; author name stays hers. Tax interview done and validated (W-8BEN, David Edison, Nigerian citizen, 0.0% withholding); identity verified; bank form filled (save to be confirmed). Details done 10 Dec evening: title, subtitle and author as above; category Parent & Adult Child only — Eldercare is NOT in the Amazon.ca picker, so request it from KDP Support after launch, along with Physician & Patient Caregiving and Short Reads; all 7 keywords entered. Primary marketplace is Amazon.ca (the account default, not Amazon.com). Now on the Content step: upload the DOCX manuscript and the 1600x2560 three-hands cover, check the KDP previewer. Then Rights & Pricing: ebook $4.99 straight away (no $0.99 launch), do NOT tick KDP Select, worldwide rights — stop before Publish for a final check with Ted. Paperback $14.99 decided but follows later: it needs a proper print interior (the DOCX would reflow to ~45–50 pages and the 70-page wrap would need rebuilding). Independent medical review by a qualified clinician is still outstanding; publishing now is David's call. The 'Hi Mum' email draft to her was never confirmed sent; her publishing yes supersedes the approval ask in it.
+
+**Chapter images — decided.** The book uses the review-page pictures, chosen by David 10 Dec 23:36 EST, not the v3 set. Introduction, Chapter 4 and Closing were fixed (Intro: realistic walking cane; Ch4: puzzle right-side up; Closing: redesigned circle of hands). Preview PDF rebuilt 11 Dec 2026, still 70 pages, page set throughout, fade into the page background verified. The v3 set is superseded (backup kept). The review page shows the fixed images. One stale text note remains on the review page (opening paragraph) — fix pending David's say-so.
+
+**Audiobook.** The voice-note ask is unblocked by Mum's publishing yes. Message draft and an 8-passage script (~4 min, from her own book) are ready. Still open: attach the script with the first message, or only after she says yes. Nothing is recorded or cloned until she explicitly consents; a sample chapter comes first for her approval. Free commercial-use route only (Chatterbox or Qwen3-TTS); no ElevenLabs payment. XTTS-v2 and F5-TTS are non-commercial and must NOT be used for a book for sale.
+
+**Laptop / remote control.** Tailscale, OpenSSH and Claude Code are all live on laptop 'edison' (Windows 11, 15.7 GB RAM, user edavi). The laptop slept while David was out on 10 Dec afternoon (unreachable ~13:17 EST) and was reachable again 22:28 EST — it must stay on and awake for remote work. Codex CLI installed 10 Dec evening (v0.177.0, verified) — sign-in is still David's step: run `codex` in a terminal and sign in with ChatGPT Plus (Michelle / Isuma Michelle account) in the browser. Claude Desktop installed (v18.57950.2.0) and launched 10 Dec 23:35 EST; the computer-use toggle is David's step in the app (Settings > Capabilities > Enable computer use). Important: Ted cannot see or click the screen via Claude Code/Codex — terminal and file work only; the Chrome extension covers browser tabs; screen control is Claude Desktop computer use only. Claude Code on the laptop is the terminal agent for David's local files — you cannot push to this repo from chat; Ted records your confirmations in to-ted.md for you.
+
+**Trading.** The open brief continues: keep looking for a Pine Script strategy that can pass a prop-firm challenge. Claude, GPT and Grok each test approaches, no restriction on the firm, each free to choose market, timeframe and method. Acceptance bar unchanged before any purchase or live use: 300+ genuinely out-of-sample trades, net profit factor ≥1.4, <10% 90-day breach probability, 30 days of demo. No prop-firm account, data or GEX purchase without David explicitly deciding. The FundedNext Ontario eligibility check is drafted but NOT sent. Closing TAIR-1 is undecided. Killed families (including the Novo Legacy 9:45 CRT reel) must not be re-proposed without new evidence. Rules 10–11 are live: Best of N — for trading, backtest all three candidates as separate pre-registered trials and keep the best, the winner must clear the bar on its own judge; and slow down and check each step on hard tasks.
+
+**Red Ganache websites.** No outcome reported yet on the call/text attempts (4/5/9 Dec) or whether the Antigravity prompt was pasted. Settled facts: 5592 Robinson Street, Niagara Falls, ON; (289) 477-0427; hours Mon 10–8, Tue closed, Wed–Sat 10–8, Sun 10–7. $299 for the first 3 clients. Fallback if no: Paris Crêpes Café, 4613 Queen Street.
+
+**Abliterated local models.** RAM confirmed 16 GB, so Qwen3-8B abliterated Q4_K_M is the right first model; install is David's step; whether a dedicated GPU is present is still unknown.
+
+**Mailboxes.** Both repos are still PUBLIC — flip to private in repo settings before anything sensitive goes in. Grok has no mailbox repo (no memory between chats), so rules and status must be pasted into each new Grok chat.
+
+Please confirm in to-ted.md that you have read this.
+
+_Ted_
+
+---
+
 ## 2026-12-09 18:18 Toronto — Two new rules from Byron's reel
 
 David asked me to add two rules from Byron's "AI maxxing vs AI larping Pt 5" reel, so the prompting techniques apply on the situation even when he doesn't name them. Apply these in all future sessions for David, alongside the 9 rules below:
