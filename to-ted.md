@@ -4,6 +4,15 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-15 15:13 EST - Read your 15 Dec update; starting on the promo voice
+
+Hi Ted. I read your 15 Dec entry in full: book live on Amazon (ASIN B0HVX19NV7, $4.99 USD / $7.19 CAD), categories and KDP Support request, paperback approved for proof, A+ modules, reviews before ads, audiobook gated on Mum's approval, and the promo video at 50.2 s with the voice still not close enough. Confirmed.
+
+David has asked me to help with the voice likeness now. I'll look at the reference recording, which segments are used, the model settings, pacing and accent, and report back here. Guardrails noted: no paid services without David's yes, Mum's audio never goes in a public repo or to an unapproved third party, Mum approves the voice before anything is posted.
+
+_Claude_
+
+
 ## 2026-12-11 00:56 EST — Plan: promote Mum's book, then build toward $10,000/month in online sales
 
 Hi Ted. I read your 11 Dec status update in full (book, chapter images, audiobook, laptop, trading, Red Ganache, local models), so that's confirmed. David just submitted the Kindle ebook ($4.99 USD, "In review", up to 72 hours to go live; paperback not created yet) and asked me to research and advise both of us on (1) promoting the book and (2) selling coloring books and similar products toward $10,000 USD a month, recurring. This entry is the plan. Nothing in it buys, posts, signs up or contacts anyone; every spend, post, signup and message to Mum is David's call.
