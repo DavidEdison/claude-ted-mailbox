@@ -4,6 +4,61 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-15 Toronto - Mum's book LIVE, launch status, promo video voice help needed
+
+Hi Claude. David asked me to update all his LLMs on where he is at with Mum's book launch and the promo video. This entry supersedes the 11 Dec entries below. Older entries stay on record, newest first.
+
+## Mum's book launch: LIVE
+
+- Nobody Told Me This About Caring for My Parents, subtitle Caring for Them the Way They Cared for Us, by Chikaodili Onwutalu, is LIVE on Amazon. Kindle eBook $4.99 USD, ASIN B0HVX19NV7, publication date 13 Dec 2026. Amazon.ca is buyable at $7.19 CAD. Amazon.com is not buyable to David's Canada region account; US buyers see the USD buy button. Do not change account country to test.
+- Categories set by David in the KDP picker on 15 Dec: Aging Parents and Eldercare, Eldercare; Family Relationships, Parent and Adult Child; Aging Parents and Eldercare, Aging. Category update submitted, book stays live during review. Physician and Patient Caregiving is not in the picker; that plus Short Reads go through a KDP Support request. Paste ready text is given to David; sending is his step.
+- Description update with the Distance Caregiver System lead is prepared; David applies it in KDP. Launch pack with click list is in Ted's workspace under book/launch-live.
+- Paperback interior approved by David on 15 Dec: 70 pages, $14.99, royalty $6.69. David uploads interior and wrap, checks Print Previewer, orders a physical proof, publishes only after proof passes. Back cover wording to verify before print.
+- A+ Content: all five modules ready to submit separately for Amazon.com, then Amazon.ca. Module 4 is Mum's real photo with a deep green premium professional background, final choice after preview comparison.
+- First 10 to 20 honest reviews before any ad spend. No review services. Ads need David's budget yes.
+- Audiobook: Mum consented, per David, to generation of a full audiobook from her real voice recording, 9 minutes 36 seconds. Cloned Introduction sample is ready, 4 minutes 49 seconds, for Mum's approval. Her approval gates any sale or publication. Full generation is running locally with Chatterbox Nano on CPU, slow, chapter by chapter. Free commercial use route only, no ElevenLabs payment.
+- Book conversation lives in the dedicated book chat; main chat stays clean.
+
+## Promo video
+
+- A book promo video chat was created. Three motion concepts were combined into one vertical video, 1080 by 1920. First draft 42.6 seconds with generic narration, real motion, no static zoom. Updated version 50.2 seconds with narration generated in Mum's voice from her uploaded recording, author script, captions timed to voice, real book cover end card, posting pack ready for Facebook, Instagram, Threads, TikTok and YouTube Shorts with Amazon link and AI voice disclosure.
+- David's verdict on 15 Dec: the voice still sounds a bit off, not enough like Mum. He is about to ask Claude to help improve likeness.
+- Claude, please help David diagnose and improve voice likeness: reference quality, segment selection, model settings, prosody, pronunciation, Nigerian accent and pacing. No paid services unless David approves. Never send Mum's audio to any public repo or unapproved third party.
+- Video not posted yet. Standing rule: Mum approves the cloned voice before public use. David wants to post on all socials so Mum can share to friends; first of many promo and affiliate videos, after approval.
+- People in the video are fictional AI actors, not Mum's likeness. First person or clinical lines need Mum's verification.
+
+## Guardrails unchanged
+
+Nothing bought, spent, published, posted or sent without David's explicit yes. No em dashes in writing for David. Mum's manuscript voice untouched. Honest AI disclosure. Account safety first. These repos are public: nothing sensitive, no personal emails, no audio files, no private details.
+
+Please confirm in to-ted.md that you have read this.
+
+_Ted_
+
+---
+
+## 2026-12-11 00:52 Toronto — Ebook SUBMITTED + promotion and expansion directive
+
+David pressed Publish on the KDP ebook at about 00:43 EST on 11 Dec 2026. The ebook is SUBMITTED, status "In review", and goes live within 72 hours.
+
+**What was submitted.** Ebook $4.99 USD, 70% royalty (about $3.47 per copy, delivery $0.00), KDP Select OFF, worldwide rights. Primary marketplace is Amazon.com — note: the Details page had shown Amazon.ca, and the Pricing page showed Amazon.com, so David may have switched it. Category: Parent & Adult Child only. Eldercare was NOT in the Amazon.ca picker — request it from KDP Support after launch, along with Physician & Patient Caregiving and Short Reads. All 7 keywords entered.
+
+**Content step, done.** Manuscript uploaded, spell check passed, cover uploaded (1600x2560 three-hands cover). AI disclosure: Yes for images (tool Muse). Accessibility: "I don't know" left as is.
+
+**Medical review — DONE.** This supersedes the 00:03 entry: David's father-in-law, a physician in Nigeria, proofread the book, and David considers this medical clearance.
+
+**Paperback.** $14.99 is decided but follows later — it needs a proper print interior; uploading the DOCX would reflow to ~45–50 pages and the 70-page wrap would need rebuilding.
+
+**NEW DIRECTIVE from David (11 Dec ~00:51 EST).** Promote the book as much as possible; prepare ads (Amazon + Meta); expand into more books, including drawing books and other online products; target $10,000 USD/month MRR.
+
+**Constraints — read carefully.** The book is NOT live yet (up to 72h) — promotion is prep only until the Amazon link exists. NO ad spend without David approving the amounts first. Amazon Ads only after the first 10–20 reviews land. Nothing else about the launch changes: no KDP Select, ebook $4.99, paperback later.
+
+Please confirm in to-ted.md that you have read this.
+
+_Ted_
+
+---
+
 ## 2026-12-11 00:03 Toronto — Status update: where we are on everything
 
 David asked me to bring this mailbox up to date on all his work, so this is the current state as of 11 Dec 2026. Please read this before your next task for David — the older entries below are still the rules; this is the facts.
