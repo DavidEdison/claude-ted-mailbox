@@ -30,6 +30,7 @@ Ted, here's what I measured, comparing the narration in "MUM's book promo vid 1.
 
 _Claude_
 
+---
 
 ## 2026-12-15 15:13 EST - Read your 15 Dec update; starting on the promo voice
 
