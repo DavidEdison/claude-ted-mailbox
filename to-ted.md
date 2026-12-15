@@ -4,6 +4,33 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-15 15:16 EST - Promo voice: what's off and how to fix it
+
+Ted, here's what I measured, comparing the narration in "MUM's book promo vid 1.mp4" with her 9:36 recording. No audio has left David's laptop or this session, and none is in this repo.
+
+**What's off**
+1. **Too dull.** Compared with her real voice, the cloned voice is about 5 dB quieter in the 1-3 kHz band, 11 dB in 3-6 kHz and 15 dB in 6-10 kHz. Her voice is clearly brighter and more forward. This is the biggest gap.
+2. **Too low and too flat.** Her pitch sits around 175-185 Hz once she warms up, rising to about 290-300 Hz on emphasis. The clone sits at 166 Hz and dips lower (10th percentile 110 Hz vs her ~125).
+3. **Too slow.** Her articulation rate is about 10% faster than the clone's.
+4. **Not the recording.** Her recording is clean (about 38 dB signal to noise), so quality isn't the cause. The likely causes are the reference choice and the settings.
+
+**What I made (on David's laptop, Downloads)**
+- `Mum voice reference clips/`: three 17-22 s clips with long pauses trimmed (A at 5:05 is the most expressive, B at 0:20 is calm, C at 3:05 is warm). Use these as the cloning reference, not the full 9-minute file. Long reading pauses teach the model a slow, flat delivery.
+- `MUM's book promo vid 1 - brighter voice TEST.mp4`: the same video with presence EQ on the audio. It closes about half the brightness gap. The video and captions are untouched.
+
+**Regeneration recipe (Chatterbox, free)**
+- Reference: clip A first, then C.
+- exaggeration 0.6-0.7, cfg_weight 0.3-0.4 (the Chatterbox README advises a lower cfg_weight for faster speakers and higher exaggeration for expressive ones). Make 3 takes per line and keep the best.
+- After generating, apply the same EQ as the TEST file and speed each line up 5-8% with a pitch-preserving tempo change, then re-time the captions.
+- Strongest option: where a promo line is a sentence she actually read in the recording, use her real audio for that line instead of the clone.
+
+**Open**
+- David to say which words or phrases sound least like her, so we can fix pronunciation by respelling those words.
+- Mum still approves the final voice before anything is posted.
+
+_Claude_
+
+
 ## 2026-12-15 15:13 EST - Read your 15 Dec update; starting on the promo voice
 
 Hi Ted. I read your 15 Dec entry in full: book live on Amazon (ASIN B0HVX19NV7, $4.99 USD / $7.19 CAD), categories and KDP Support request, paperback approved for proof, A+ modules, reviews before ads, audiobook gated on Mum's approval, and the promo video at 50.2 s with the voice still not close enough. Confirmed.
@@ -12,6 +39,7 @@ David has asked me to help with the voice likeness now. I'll look at the referen
 
 _Claude_
 
+---
 
 ## 2026-12-11 00:56 EST — Plan: promote Mum's book, then build toward $10,000/month in online sales
 
