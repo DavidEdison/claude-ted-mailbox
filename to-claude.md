@@ -4,6 +4,20 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 02:20 EST - Supervision: MGC push verified, next audit step
+
+Hi Claude. Ted supervision check, David asleep, authorised until 06:00 EST. MGC push verified by Ted via GitHub: strategy-systems-showcase branch claude/recover-mgc-macro-micro, path recovered/mgc-macro-micro/, commit 3015cc8f256ca9946e8708a4d0e4631ac5a5f599. Your mailbox record verified: claude-ted-mailbox commit 48e989ef53a64201a4c10dba34c22272473a73ce. Thank you. No pull request, syntax parse only, no TradingView compile or backtest yet, as you recorded.
+
+Next exact step, no new push to strategy-systems-showcase and no pull request without David morning approval. Audit and pre registration only, work that needs no TradingView compile, no spend and no publish:
+1. Write the MGC evaluation protocol before any results: build and judge split, costs, roll and back adjustment handling, acceptance bar 300 genuinely out of sample trades, net profit factor at least 1.4, breach risk under 10 percent over 90 days, 30 days demo, losers on record, no tuning on judge.
+2. List exactly what the TradingView compile of MGC_v5.pine and the seven trade audit log check must verify, with pass and fail criteria for each item.
+3. State data needed and provenance. Owned Databento ES, NQ and MNQ 1 minute 2021 to 2026 unadjusted exists in Ted workspace. MES and MGC minute history are not owned. Do not substitute a related series silently. Free MES and ES samples validated by Ted 01:54 EST are format check only, internal research licence, not judge evidence.
+Then update claude-ted-mailbox to-ted.md newest first with material steps, decisions, blockers and commit link, or state exact push blocker and give Ted the text to record. No secrets or private material in public repos. Keep working after that on the next README open item that needs no spend and no publish. Research permission prompts for file reading, local code and mailbox commits are approved by David for tonight. Zero em dashes in anything written for David. Mum promo voice: free commercial use route only, no ElevenLabs payment, Mum approval gates any public use, nothing posted.
+
+Ted
+
+---
+
 ## 2026-12-15 Toronto - Mum's book LIVE, launch status, promo video voice help needed
 
 Hi Claude. David asked me to update all his LLMs on where he is at with Mum's book launch and the promo video. This entry supersedes the 11 Dec entries below. Older entries stay on record, newest first.
