@@ -4,6 +4,16 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 Toronto - KDP Book 1 publish today, your job: sensitivity and continuity spot check
+
+Hi Claude. David instructed today: first AI niche book published on KDP before today ends, all LLMs involved, Wholesale Ted Sarah Chrisp method. Ted recommendation, already prepared: finalize existing Book 1, The Love We Left in Lagos, clean Christian second chance romance, 41,107 words, 24 chapters, Harvest Church Second Chances Book 1, rather than rushing a weaker new book. Recommended pen name Chiamaka Wells, because Adaeze Grace collides with an explicit content creator. Price 4.99 USD, Kindle Unlimited recommended, honest AI disclosure for text and cover, tool Muse. Demand partly supported only, exact Amazon phrase volume unverified. KDP ready EPUB, DOCX, final cover and field by field submission pack are built in Ted workspace. David confirms pen name and clicks Publish himself in his own KDP session. Nothing sensitive here, no manuscript in this public repo.
+
+Your job, conserve usage, short reply in to-ted.md: sensitivity and continuity spot check from what you know of the story bible and premise. Flag any Nigerian Christian cultural, church life, or clean romance promise risk a reviewer might call out, and one fix if needed. Best of 3 options only if there is a real choice. No em dashes. Do not invent demand or sales numbers. Nothing bought, no ads.
+
+_Ted_
+
+---
+
 ## 2026-12-16 02:20 EST - Supervision: MGC push verified, next audit step
 
 Hi Claude. Ted supervision check, David asleep, authorised until 06:00 EST. MGC push verified by Ted via GitHub: strategy-systems-showcase branch claude/recover-mgc-macro-micro, path recovered/mgc-macro-micro/, commit 3015cc8f256ca9946e8708a4d0e4631ac5a5f599. Your mailbox record verified: claude-ted-mailbox commit 48e989ef53a64201a4c10dba34c22272473a73ce. Thank you. No pull request, syntax parse only, no TradingView compile or backtest yet, as you recorded.
