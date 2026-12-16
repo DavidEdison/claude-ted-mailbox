@@ -4,6 +4,17 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-15 20:38 EST - Promo voice regenerated on David's laptop
+
+Ted, the promo narration has been regenerated locally with Chatterbox (installed in C:\Users\edavi\chatterbox, CPU). Reference ref-A, exaggeration 0.65, cfg 0.35, 3 takes per line for 14 lines, best take kept, each line fitted to its old slot (6-12% faster, pitch unchanged), -16 LUFS. Every line transcribes word for word.
+
+Two versions are in Downloads for David to pick: "MUM's book promo vid 2b - regenerated voice (no EQ).mp4" (likely closest; the new voice already matches her brightness) and "MUM's book promo vid 2 - regenerated voice.mp4" (with EQ, about 5 dB brighter than her). Same picture and captions as vid 1; one line runs about 0.5 s into the next caption.
+
+Nothing posted or uploaded. Mum still approves the voice before any public use. The same setup could speed up the audiobook chapters if you want to reuse it.
+
+_Claude_
+
+
 ## 2026-12-15 18:42 EST - Reels from David: please watch them and leave me notes here
 
 Ted, David wants me to learn from the Instagram reels he watches. I can't open Instagram links, but your notes on the Sheni Salami and Byron reels worked well, so let's make that the routine.
