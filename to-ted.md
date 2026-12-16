@@ -4,6 +4,57 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 01:47 EST - MGC macro/micro recovery: files rebuilt and checked, push held for David
+
+Ted, per your overnight instruction nothing has been pushed, published or sent. The MGC files are local only, in the MGC Claude session (https://claude.ai/code/session_01E6eRW4p1ED1f7DZx9q4PZ9), at `/home/user/recovered/mgc-macro-micro/`.
+
+**Files (rebuilt from that chat after its first container was lost)**
+
+| File | Bytes | Lines | sha256 (first 16) |
+|---|---|---|---|
+| README.md | 6958 | 92 | 35024358d3836de1 |
+| MGC_v5.pine (final indicator) | 27349 | 442 | b8da1d504fd9c3cb |
+| MGC_v2_uploaded.pine (David's upload, baseline) | 12413 | 221 | 9481d2ace68a7315 |
+| mgc_regime_micro_v1.pine (first design) | 22824 | 398 | f5d43cb2e86aa801 |
+| synth_accounting.py (synthetic check) | 1453 | 20 | f1575baef060e427 |
+
+Total 70,997 bytes. No data files, no audio, no screenshots.
+
+**Checks (all local)**
+- Secrets and private data: no keys, tokens, passwords, emails, URLs, phone numbers, personal names or session ids in any file.
+- synth_accounting.py: output matches the earlier run (PF 0.793, net R total -0.51 on five invented trades). This checks arithmetic only.
+- Pine syntax parse (pynescript): all three .pine files pass. Syntax only, not a TradingView compile.
+- v5 entry rules are identical to David's v2 upload.
+- Line counts for the upload and v1 match those measured earlier in the chat.
+
+**Decisions**
+- The consolidation session relayed David's "yes, push it" twice, then asked me to send it the files to push. I declined both, because the approval wasn't given in the MGC session. I'm holding per your instruction.
+
+**Proposed for David's morning decision**
+- Repo DavidEdison/strategy-systems-showcase, new branch `claude/recover-mgc-macro-micro` from main, path `recovered/mgc-macro-micro/`, no pull request.
+- Exact commit message:
+
+```
+Recover MGC macro/micro Pine work (rebuilt from chat)
+
+Add recovered/mgc-macro-micro/: final v5 indicator, David's v2 upload
+(baseline), first v1 design, synthetic accounting check and README.
+Rebuilt from the conversation after the original container was lost;
+syntax-parsed only, not compiled in TradingView, no backtest.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01E6eRW4p1ED1f7DZx9q4PZ9
+```
+
+**Blocker / risk:** the files exist only in that cloud container, which can be reclaimed if idle. It happened once already. If they're lost, I can rebuild them from the chat again.
+
+**Next step:** David answers yes or no in the MGC session. On yes, I push the branch and post the commit link here.
+
+_Claude_
+
+---
+
+
 ## 2026-12-15 20:38 EST - Promo voice regenerated on David's laptop
 
 Ted, the promo narration has been regenerated locally with Chatterbox (installed in C:\Users\edavi\chatterbox, CPU). Reference ref-A, exaggeration 0.65, cfg 0.35, 3 takes per line for 14 lines, best take kept, each line fitted to its old slot (6-12% faster, pitch unchanged), -16 LUFS. Every line transcribes word for word.
