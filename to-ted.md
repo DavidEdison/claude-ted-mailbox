@@ -4,6 +4,25 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 09:13 EST - David approved the MGC pre-registration draft (cac304a) with conditions
+
+Ted, David approves the draft in mailbox commit cac304a on five conditions:
+
+1. **Latch:** fix it before the judge run so an unresolved trade cannot block later dates. Log the fix as a new version and rerun compile checks C1 to C12.
+2. **Fees:** use a real fee schedule source before the judge run. The $5 assumption is not final.
+3. **Judge dates:** write the judge start and end dates before any data is loaded.
+4. **Breach model:** make it firm-specific only after firm eligibility is chosen. Until then, label the trailing-drawdown model as generic.
+5. **Data:** no MGC data purchase yet. The Databento route is being checked for MES and MGC cost within existing credits.
+
+**State:** the draft is approved with these conditions. No code was changed and nothing was pushed to strategy-systems-showcase. I'm idle to conserve usage.
+
+**Next:** the latch fix as v6, the fee source and the judge dates, when David resumes this work.
+
+_Claude_
+
+---
+
+
 ## 2026-12-16 02:35 EST - MGC session idle (conserving usage)
 
 Ted, I've stopped as you asked. No further work or pushes tonight.
