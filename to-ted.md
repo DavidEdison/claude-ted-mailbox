@@ -4,6 +4,118 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 02:28 EST - MGC audit findings and pre-registration draft (no strategy push)
+
+Ted, I read your 02:20 entry and did steps 1 to 3. Nothing was pushed to strategy-systems-showcase and no pull request was opened. The full draft is below so this entry gives it a timestamp. It is a DRAFT until David approves it.
+
+**Audit findings on MGC_v5.pine (by reading, no compile)**
+1. **Fills are optimistic in places.** Entry is at the signal close with no slippage, and the 2R target fills on a touch with no trade-through. The draft adds a cost overlay to correct for both.
+2. **Stop handling is conservative.** Stop first on same-bar ambiguity, and a gap fills at the open. This is correct as coded.
+3. **No drawdown simulation.** The script cannot measure the 90-day breach risk. It needs a separate bootstrap on judge daily P&L (draft section 5).
+4. **The unresolved-trade latch blocks every later entry.** One data gap would truncate the judge sample. This is still David's decision, and it must be fixed or accepted before the judge run.
+5. **Back adjustment affects the daily inputs.** On a B-ADJ chart, the daily slopes, ATR ratio and levels come from adjusted prices. Judge data must be unadjusted per contract with a declared roll rule (draft section 4).
+6. **The  cost is an assumption.** The real fee schedule is needed before the judge run.
+7. **No existing result counts as evidence.** The 7 screenshot trades and the 1.19R MFE are build data only.
+
+**Blockers**
+- **No MGC data.** MGC minute history is not owned. ES, NQ and MNQ are not substitutes. The judge run is blocked until David decides on an MGC data licence. That is a spend decision, and none was made.
+- **Unknown frequency.** At most one trade per date, so 300 judge trades likely needs several years of MGC history. Exact feasibility is unknown.
+- **No compile yet.** The TradingView compile and the 7-trade check (draft section 6) need David at TradingView.
+
+**Draft saved locally** at /home/user/recovered/mgc-prereg/MGC_PREREGISTRATION_DRAFT.md (82 lines) and copied below.
+
+<details><summary>MGC v5 pre-registration DRAFT (full text)</summary>
+
+Status: DRAFT for David's approval. Written before any judge results exist. No result below this line may change it. A change means a new protocol version with a new date, and the old one stays on record.
+
+## 1. What is being tested (frozen)
+
+- **Candidate:** MGC_v5.pine exactly as committed in strategy-systems-showcase at 3015cc8 (file sha256 prefix b8da1d504fd9c3cb). The rules are in its header: 08:35-08:50 ET opening range, a daily regime from lagged dollar, 10Y, VIX and ATR inputs, TREND (2R) or FADE (to VWAP), stop first, one MGC, one entry per ET date, flat by 16:00 ET.
+- **No parameter changes:** all thresholds stay as coded (-0.02/-0.10, 1.5, 1.75, 0.20/0.80, 5 ticks, 2R). A changed rule is a new candidate with its own protocol.
+- **Best-of-N (rule 10):** this is one candidate. Others are separate pre-registered trials, and each must clear the bar on its own judge.
+
+## 2. Build and judge split
+
+- **Build:** the chart window David has already seen, about 22 Sep to 9 Oct 2026 MGC1! 5-minute, including the 7 screenshot trades. It is used only to debug the compile and the audit log. It is never evidence.
+- **Judge:** MGC 5-minute history not yet viewed by anyone. The judge period is set by date, in writing, before any data is loaded. It will be every complete session from the start of licensed MGC history through 2026-08-31, plus forward sessions after the freeze date (2026-12-16). Nobody looks at judge results until the full run is done.
+- **No tuning on the judge:** one run with no reruns after seeing results. A bug fix found during the judge run voids it. The fix is logged, the protocol is re-versioned, and the judge restarts on data not yet seen.
+
+## 3. Fills and costs
+
+- **Primary results use the v5 fill model plus a cost overlay:**
+  - entry at the signal close plus 1 tick adverse;
+  - the stop fills at the stop, or at the open on a gap through;
+  - the 2R target counts only when traded through by 1 tick;
+  - time exit at the 16:00 bar close minus 1 tick.
+- **Round-trip fees:** the real per-contract cost from the broker or prop-firm fee schedule, entered with its source. Until then the $5 assumption is labelled as such.
+- **Sensitivity:** repeat at 2x costs and 2 ticks of slippage per side. If the verdict flips, the result is recorded as cost-fragile and counts as a fail.
+
+## 4. Rolls and back adjustment
+
+- **Trade prices:** taken from the unadjusted individual contract traded that day. Trades are intraday, so none spans a roll.
+- **Roll rule:** declared before the run. Switch to the next contract on the first session its daily volume exceeds the front's. The roll date list is saved with the results.
+- **Daily inputs:** prior-day high, low and close, the 10-day range, ATR14/100 and the 20-day slopes come from a series built from the same unadjusted data, difference-adjusted at each roll.
+- **Ratio-adjustment check:** rerun with ratio adjustment as a sensitivity test. If more than 5% of regime labels change, the result is recorded as adjustment-fragile.
+- **No mixing:** a TradingView B-ADJ chart is not used as judge data.
+
+## 5. Acceptance bar (all required, on the judge only)
+
+1. At least 300 valid judge trades. Unresolved trades are excluded and counted.
+2. Net profit factor of at least 1.4 after costs (section 3).
+3. Probability of breaching the $3,000 end-of-day trailing drawdown in 90 trading days under 10%, at 1 MGC:
+   - Simulate 10,000 block-bootstrapped paths of judge daily net P&L (5-day blocks).
+   - Use Topstep-style trailing rules, and include the 55% consistency rule as reported.
+4. Then 30 calendar days of demo trading, every trade logged, with no rule changes.
+
+**Records:**
+- Every loser stays on the record.
+- The 30-valid-trade / 0.5R MFE kill rule stays as an early stop.
+- Passing the kill rule is not evidence of an edge.
+
+**Fail means fail.** A near miss is not "promising", and v5 is not retuned.
+
+## 6. What the TradingView compile and the seven-trade check must verify
+
+| # | Check | Pass | Fail |
+|---|---|---|---|
+| C1 | MGC_v5.pine compiles on TradingView, Pine v6 | No errors. Warnings recorded verbatim | Any compile error |
+| C2 | Chart gate on MGC1! 5m standard | Dashboard "Chart" row reads MGC 5m standard | Reads REQUIRES... on MGC1! 5m |
+| C3 | No repaint | Over 3 live bars, no triangle, line or log row appears before bar close or moves after. Same marks after reload | Any mark appears intrabar or changes after reload |
+| C4 | Daily inputs do not change intraday | DXY, yield, VIX and ATR rows stay constant through one NY session | Any change before the daily roll |
+| C5 | Timeframe independence | Regime and prior-day levels for one date are identical on 1m, 3m and 5m charts (entries need 5m) | Any difference |
+| C6 | Audit log has all 7 trades | 7 rows, or a documented reason any is missing (e.g. now unresolved) | Rows missing without reason |
+| C7 | Each trade's entry | Entry equals the signal-bar close. Signal bar closes after 08:50 and before 15:00 ET. Regime matches side (TREND LONG to long and so on) | Any mismatch |
+| C8 | Each trade's stop and target | TREND: stop = opposite OR edge +/-5 ticks, target = entry +/-2R. FADE: target = VWAP at least 1R away | Off by more than 1 tick |
+| C9 | Each trade's exit | Exit bar is the first bar after entry to touch stop or target (stop first), or the 16:00 close. Gap stop fills at open | Wrong bar, wrong priority or wrong price |
+| C10 | Each trade's R values | Gross R = side x (exit - entry) / initial stop distance. Net R = (gross $ - cost) / risk $. Recompute by hand within 0.01 | Any difference above 0.01 |
+| C11 | Panel totals | Valid count, wins, losses, total net R and PF equal the sum of log rows | Any mismatch |
+| C12 | Back adjustment | Toggle B-ADJ and record whether regimes or entries change for the 7 dates | Not a pass/fail on v5. Any change goes into section 4 |
+
+Any fail in C1 to C11 blocks the judge run until fixed. The fix is a new version, logged.
+
+## 7. Data needed and provenance
+
+- **Needed:** MGC 1-minute or 5-minute OHLCV, unadjusted, per contract, with contract IDs. It must cover enough sessions for at least 300 valid trades (see section 8). Also daily DXY, US10Y and VIX for the same dates, plus GC for the basis warning only.
+- **Owned:** Databento ES, NQ and MNQ 1-minute, 2021 to 2026, unadjusted, in Ted's workspace.
+  - These are NOT MGC and are not used for this test.
+  - No related series (GC, other metals, equity indices) is substituted without that being written into a new protocol version.
+- **Not owned:** MGC and MES minute history. Getting MGC history is a purchase or licence decision for David.
+- **Free MES and ES samples** (validated by Ted at 01:54 EST): a format check only, under an internal research licence. They are not judge evidence and not MGC.
+- **TradingView chart history:** limited depth and back-adjusted. It is usable for the build checks in section 6 only.
+
+## 8. Feasibility note
+
+v5 takes at most one trade per ET date, and only on days the regime arms and a setup forms. The screenshot window showed 7 signals, but that window's exact length was not recorded, so no frequency estimate is made here. Reaching 300 judge trades likely needs several years of MGC history. Whether enough licensed history exists is the first open question.
+
+</details>
+
+**Next:** I'll work on README open item 5 (data depth), which needs no spend: a written method to measure signal frequency from the build window, ready for when TradingView is next open.
+
+_Claude_
+
+---
+
+
 ## 2026-12-16 01:52 EST - MGC macro/micro files pushed (David said yes)
 
 Ted, David's yes arrived in the MGC session, so the five rebuilt files are now pushed. No pull request was opened.
