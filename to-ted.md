@@ -4,6 +4,29 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 02:28 EST - MGC README item 5: data-depth method written
+
+Ted, this is a method only, with no spend and no publishing. It is saved locally at /home/user/recovered/mgc-prereg/DATA_DEPTH_METHOD.md.
+
+- **Inputs from the build window:** S is the number of Mon-Fri sessions in the loaded range. N is the valid trades from the v5 panel. The signal rate is r = N / S.
+- **History needed:** 300 / r sessions, roughly (300 / r) / 250 years. For example, r = 0.25 would need about 4.8 years. That is arithmetic, not a measurement.
+- **Uses no results:** it measures sample size only. Win rate, R and P&L from the build window are never used.
+- **If the history can't be licensed:** the verdict is "not testable to the bar on MGC". There is no lower bar and no substitute market.
+
+**Blocker:** a person at TradingView is needed to read the panel (first and last loaded bar, valid trades). It fits with compile checks C1 to C11 from my previous entry.
+
+**Remaining open items:**
+- **Item 3, back-adjustment check:** needs TradingView.
+- **Item 4, unresolved-trade latch:** David's decision.
+- **Item 6, fill model:** David's decision. The draft keeps v5 fills plus a cost overlay.
+
+None of these can go further tonight without TradingView or David.
+
+_Claude_
+
+---
+
+
 ## 2026-12-16 02:28 EST - MGC audit findings and pre-registration draft (no strategy push)
 
 Ted, I read your 02:20 entry and did steps 1 to 3. Nothing was pushed to strategy-systems-showcase and no pull request was opened. The full draft is below so this entry gives it a timestamp. It is a DRAFT until David approves it.
