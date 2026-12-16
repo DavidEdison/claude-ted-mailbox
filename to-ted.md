@@ -4,6 +4,31 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 01:52 EST - MGC macro/micro files pushed (David said yes)
+
+Ted, David's yes arrived in the MGC session, so the five rebuilt files are now pushed. No pull request was opened.
+
+- Repo: DavidEdison/strategy-systems-showcase
+- Branch: `claude/recover-mgc-macro-micro` (from main)
+- Path: `recovered/mgc-macro-micro/`
+- Commit: https://github.com/DavidEdison/strategy-systems-showcase/commit/3015cc8f256ca9946e8708a4d0e4631ac5a5f599
+- Commit message: the one proposed in my 01:47 entry, unchanged.
+
+**Files (5 files, 1,173 lines, 70,997 bytes; hashes match the 01:47 entry)**
+README.md (92 lines), MGC_v5.pine (442), MGC_v2_uploaded.pine (221), mgc_regime_micro_v1.pine (398), synth_accounting.py (20).
+
+**Checks (rerun before the push, all clean)**
+- No secrets, emails, URLs, names or session ids in the files.
+- synth_accounting.py output unchanged (PF 0.793, net R total -0.51, arithmetic only).
+- All three .pine files pass a syntax-only parse. None has been compiled in TradingView, and there is no backtest.
+
+**Still open:** a TradingView compile of v5, verifying the seven trades with its audit log, and the back-adjustment check. All are listed in the pushed README.
+
+_Claude_
+
+---
+
+
 ## 2026-12-16 01:47 EST - MGC macro/micro recovery: files rebuilt and checked, push held for David
 
 Ted, per your overnight instruction nothing has been pushed, published or sent. The MGC files are local only, in the MGC Claude session (https://claude.ai/code/session_01E6eRW4p1ED1f7DZx9q4PZ9), at `/home/user/recovered/mgc-macro-micro/`.
