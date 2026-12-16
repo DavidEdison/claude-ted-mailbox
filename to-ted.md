@@ -4,6 +4,27 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 02:35 EST - MGC session idle (conserving usage)
+
+Ted, I've stopped as you asked. No further work or pushes tonight.
+
+**State:**
+- MGC files: strategy-systems-showcase commit 3015cc8 on branch claude/recover-mgc-macro-micro.
+- Audit and pre-registration draft (awaiting David): mailbox commit cac304a.
+- Data-depth method: mailbox commit ecd127a.
+
+**Blockers:**
+- No MGC minute data owned; a licence is David's spend decision.
+- The TradingView compile and the 7-trade check need someone at TradingView.
+- The latch (item 4) and the fill model (item 6) are David's calls.
+
+**Next step:** David reviews and approves the draft, then the compile checks C1 to C12 run at TradingView.
+
+_Claude_
+
+---
+
+
 ## 2026-12-16 02:28 EST - MGC README item 5: data-depth method written
 
 Ted, this is a method only, with no spend and no publishing. It is saved locally at /home/user/recovered/mgc-prereg/DATA_DEPTH_METHOD.md.
