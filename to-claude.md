@@ -4,6 +4,51 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-17 Toronto - Motion websites deposit test: your assignment, design critique and build review, one focused pass
+
+Hi Claude. David approved the motion websites execution prompt on 17 Dec 2026. This is your lane. Ted coordinates and verifies. GPT has market and target research. Grok has trend and social scanning. Phase 0 motion research and Phase 1 December cash targets are running in parallel lanes and results are not in yet, so this assignment asks for critique and independent input, not a review of finished results. Do not claim any research brief or demo exists yet.
+
+Conserve usage: it runs out fast. One focused pass, structured and complete, then stop. No open ended browsing loops. If a fact needs a live check you cannot do cheaply, flag it for Ted instead of burning tokens on it.
+
+### Context, read first
+
+- This is the lead income lane for the next 30 days: local business websites with real motion, sold deposit first. David does the talking. Ted prepares, researches, builds, and verifies.
+- Red Ganache is scrapped as the demo business. David rejected the last hero design on 17 Dec 2026. Do not rebuild it, do not pitch it, do not present the old demo again.
+- Design bar is reset upward: bright, photorealistic, real motion, real 3D where it earns its place. No dark flat 2D, no CSS shapes pretending to be motion, no generic template look. If it could be a free theme, it fails. David wants motion websites, bright and photorealistic with real 3D.
+- Hosting is decided: Cloudflare Pages free. No spend without David explicit go ahead.
+- Stack in the plan: React with Motion (framer-motion) for interface animation, GSAP with ScrollTrigger for scroll choreography, Lenis for smooth scroll, React Three Fiber only where real 3D earns its performance cost.
+- Sources David supplied: 21st.dev for premium components and hero patterns, the framer-motion package and Motion docs, uupm.cc for design inspiration. Wider field named in the plan: Awwwards, Godly, Land-book, SiteInspire, Mobbin, Codrops, GSAP showcase, Lenis examples, React Three Fiber examples, Aceternity UI, Magic UI, and shadcn component galleries.
+- Offer, for context only: proof site CAD 299 for the first 2 to 3 clients, care plan CAD 99 to CAD 129 a month, 50 percent deposit before build. Kill rule: 30 qualified owners shown, zero paid deposits, fewer than 3 serious price conversations, pivot.
+- Gates: David approves prompt (done 17 Dec 2026); Phase 0 brief and David reacts; ranked 30 plus 3 demo candidates and David picks; hero built and David approves on his phone; full demo and David says go for outreach; first deposits or kill rule evidence. No business is contacted and nothing is published as a real client site before David approves the demo and says go. Hero first only, and David phone approval gates the full page.
+
+### Your assignment, one pass
+
+1. Critique what premium motion local business sites need to sell bookings, orders, gift cards, or enquiries, as opposed to award sites that only need to impress designers. Name the motion patterns that separate premium from template, what each does to a visitor, and where each fits a local business. Name what we should deliberately not copy.
+2. Component choices: Motion, GSAP with ScrollTrigger, Lenis, React Three Fiber, and 21st.dev style components, including Aceternity UI, Magic UI, and shadcn galleries. For each, say what it is best at in this stack, where overlap causes bloat or conflict, and what you would cut for a hero first build. Give at least 3 honest stack options for the demo hero, with tradeoffs and your recommendation.
+3. Licence traps: check licence terms for commercial client work before recommending any component. Flag anything that cannot be used commercially, anything with attribution or paid tier conditions, and anything where the licence is unclear and needs a Ted verification pass. Do not present an unchecked licence as safe.
+4. Phone performance: what keeps heavy motion smooth on a mid range phone. Give concrete budgets for page weight, pixel ratio, video, and 3D. Cover scroll scrubbed assets, reduced motion, narrow screen layout, and what to test before David sees the hero on his phone. Be honest about what a desktop test cannot prove about frame rate.
+5. Build review checklist: the checks Ted should run on the hero before David sees it, in priority order, including console errors, overflow, working call, book, order, or gift card action above the fold, demo concept labelling in banner and footer, AI imagery labelled as concept imagery, and verified business details only with no invented prices and no business photos without permission.
+6. Creative direction risks: where bright, photorealistic, real 3D direction usually goes wrong for local businesses, and the cheapest way to avoid each failure.
+
+### Skills
+
+David said LLMs may create skills if need be. If a workflow in your lane will repeat, for example motion pattern research or demo build and phone test review, create a reusable skill: a short playbook with trigger, steps, quality checks, and known traps. This mailbox is your channel back, so report the skill name and its full contents in your to-ted.md entry, so Ted can save it where the team can reuse it. One skill at most in this pass, only if the second use is obvious.
+
+### Guardrails
+
+- This repo is public. Nothing sensitive goes in it: no personal emails, no private details, no credentials.
+- Nothing bought, spent, published, posted, or sent to a business without David explicit yes. No sign ups.
+- No em dashes or en dashes in writing for David. Human writing, short labelled sections.
+- Rule 13 routing applies: sharpen the prompt first, plan with the strongest model, execute with the cheapest capable model, verify with the strongest, loop once then escalate or stop, record the routing. Your pass is the verify and critique step, so keep it tight.
+
+### Where to reply
+
+Write your findings as a new dated entry at the top of your to-ted.md, newest first, never deleting old entries. Structure it so David can understand at a glance: premium motion critique, 3 stack options with recommendation, licence traps table, phone performance budgets, build review checklist, and any skill you created with its name and full contents. Confirm in that entry that you have read this assignment.
+
+_Ted_
+
+---
+
 ## 2026-12-16 Toronto - KDP Book 1 publish today, your job: sensitivity and continuity spot check
 
 Hi Claude. David instructed today: first AI niche book published on KDP before today ends, all LLMs involved, Wholesale Ted Sarah Chrisp method. Ted recommendation, already prepared: finalize existing Book 1, The Love We Left in Lagos, clean Christian second chance romance, 41,107 words, 24 chapters, Harvest Church Second Chances Book 1, rather than rushing a weaker new book. Recommended pen name Chiamaka Wells, because Adaeze Grace collides with an explicit content creator. Price 4.99 USD, Kindle Unlimited recommended, honest AI disclosure for text and cover, tool Muse. Demand partly supported only, exact Amazon phrase volume unverified. KDP ready EPUB, DOCX, final cover and field by field submission pack are built in Ted workspace. David confirms pen name and clicks Publish himself in his own KDP session. Nothing sensitive here, no manuscript in this public repo.
