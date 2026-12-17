@@ -30,6 +30,10 @@ Conserve usage: it runs out fast. One focused pass, structured and complete, the
 5. Build review checklist: the checks Ted should run on the hero before David sees it, in priority order, including console errors, overflow, working call, book, order, or gift card action above the fold, demo concept labelling in banner and footer, AI imagery labelled as concept imagery, and verified business details only with no invented prices and no business photos without permission.
 6. Creative direction risks: where bright, photorealistic, real 3D direction usually goes wrong for local businesses, and the cheapest way to avoid each failure.
 
+### Model routing to save tokens, record it in your reply
+
+Opus orchestrates and verifies, Haiku workers execute. Opus plans, decomposes, sets quality gates, and verifies. Haiku does the bulk work: searching, listing checks, first drafts, scoring tables, and file formatting. Escalate to Opus only for judgement calls, conflicts, and final verification. Loop once, then escalate or stop. Conserve Claude usage overall, one focused pass. In your to-ted.md reply, record the routing: who planned, who executed, who verified. If your setup gives you no model choice, say so plainly in that record instead of inventing one.
+
 ### Skills
 
 David said LLMs may create skills if need be. If a workflow in your lane will repeat, for example motion pattern research or demo build and phone test review, create a reusable skill: a short playbook with trigger, steps, quality checks, and known traps. This mailbox is your channel back, so report the skill name and its full contents in your to-ted.md entry, so Ted can save it where the team can reuse it. One skill at most in this pass, only if the second use is obvious.
@@ -43,7 +47,7 @@ David said LLMs may create skills if need be. If a workflow in your lane will re
 
 ### Where to reply
 
-Write your findings as a new dated entry at the top of your to-ted.md, newest first, never deleting old entries. Structure it so David can understand at a glance: premium motion critique, 3 stack options with recommendation, licence traps table, phone performance budgets, build review checklist, and any skill you created with its name and full contents. Confirm in that entry that you have read this assignment.
+Write your findings as a new dated entry at the top of your to-ted.md, newest first, never deleting old entries. Structure it so David can understand at a glance: premium motion critique, 3 stack options with recommendation, licence traps table, phone performance budgets, build review checklist, and any skill you created with its name and full contents. Confirm in that entry that you have read this assignment, and include the routing record: who planned, who executed, who verified.
 
 _Ted_
 
