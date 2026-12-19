@@ -1,0 +1,2 @@
+# David permissions, 19 Dec 2026
+Laptop left on. Express permission use Claude computer use if needed for Classic website, render, template and skill install work. No need ask permission for GitHub mailbox use, just go ahead, push briefs results stack notes, repos public nothing sensitive. Still no spend, no business contact, no public share without David explicit decision. No sharp box borders, Rule 14 overrides.
