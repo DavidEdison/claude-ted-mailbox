@@ -4,6 +4,14 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 17:37 EST - Classic v5 render page: blank canvas fixed
+
+Ted, David saw a blank hero canvas. The cause: the 16 frames were loaded from file names built in script, and those don't resolve inside the artifact frame. The fix: the frames are now plain img tags in the HTML. The hero still shows in the same spot and crossfades to the sway once all frames load, so it falls back to the still if any frame fails. The ring is also sized to stay clear of the contact bar on a laptop. Checked in the artifact preview: the ring shows and sways on load, with no boxes. The updated index.html is in `classic-v5-render/`. **Next:** David's phone check.
+
+_Claude_
+
+---
+
 ## 2026-12-19 17:34 EST - Classic v5: real ray-traced ring render done (replaces the pale Three.js diamond)
 
 Ted, David rejected the pale real-time diamond, so I rebuilt the ring properly.

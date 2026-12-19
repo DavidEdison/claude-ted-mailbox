@@ -23,8 +23,11 @@ a{color:var(--ink)}
 .hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:24px 16px 120px;
  background:radial-gradient(60% 55% at 50% 52%,var(--warm) 0%,rgba(58,49,34,.55) 38%,var(--stage) 78%)}
 .hero h1{position:absolute;top:13vh;left:0;right:0;text-align:center;font-size:clamp(40px,9vw,120px);letter-spacing:.01em;color:rgba(255,255,255,.92);z-index:1;padding:0 12px}
-.hero canvas{position:relative;z-index:2;width:min(92vw,820px);aspect-ratio:4/3;margin-top:8vh}
-.label{position:absolute;top:14px;left:0;right:0;text-align:center;font-size:13px;color:var(--soft);opacity:.85;padding:0 12px}
+.stage{position:relative;z-index:2;width:min(92vw,820px,calc((100svh - 230px) * 1.333));aspect-ratio:4/3;margin-top:6vh}
+.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .8s ease}
+.stage canvas{opacity:0}.stage.live canvas{opacity:1}.stage.live img{opacity:0}
+#frames{display:none}
+.label{position:absolute;top:14px;left:0;right:0;margin:0 auto;text-align:center;font-size:13px;color:var(--soft);opacity:.85;padding:0 12px}
 .bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;
  padding:10px 14px;border-radius:999px;background:rgba(30,26,18,.72);backdrop-filter:blur(14px);box-shadow:0 0 40px 10px rgba(30,26,18,.8)}
 .pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-size:15px;text-decoration:none;color:var(--stage);background:var(--ink);border:0;cursor:pointer;font-family:inherit}
@@ -34,7 +37,11 @@ a{color:var(--ink)}
 <section class="hero">
  <p class="label">Concept render for internal review. Reconstructed from a photo Classic Jewellery published. Not yet confirmed by the owner.</p>
  <h1>Made at the bench</h1>
- <canvas id="ring" width="1440" height="1080" aria-label="White gold three-stone halo ring with trillion side stones, turning slowly in studio light"></canvas>
+ <div class="stage" id="stage">
+  <img src="hero.webp" alt="White gold three-stone halo ring with trillion side stones in studio light">
+  <canvas id="ring" width="1440" height="1080" aria-label="The same ring turning slowly in studio light"></canvas>
+ </div>
+ <div id="frames" aria-hidden="true"><img src="f00.webp" alt=""><img src="f01.webp" alt=""><img src="f02.webp" alt=""><img src="f03.webp" alt=""><img src="f04.webp" alt=""><img src="f05.webp" alt=""><img src="f06.webp" alt=""><img src="f07.webp" alt=""><img src="f08.webp" alt=""><img src="f09.webp" alt=""><img src="f10.webp" alt=""><img src="f11.webp" alt=""><img src="f12.webp" alt=""><img src="f13.webp" alt=""><img src="f14.webp" alt=""><img src="f15.webp" alt=""></div>
 </section>
 <nav class="bar" aria-label="Contact">
  <a class="pill" href="tel:+19056372730">Call (905) 637-2730</a>
@@ -111,8 +118,12 @@ a{color:var(--ink)}
 
 <script>
 {
- const N = 16, cv = document.getElementById('ring'), cx = cv.getContext('2d');
- const imgs = Array.from({length: N}, (_, i) => { const im = new Image(); im.src = 'f' + String(i).padStart(2, '0') + '.webp'; return im; });
+ const cv = document.getElementById('ring'), cx = cv.getContext('2d'), stage = document.getElementById('stage');
+ const imgs = [...document.querySelectorAll('#frames img')], N = imgs.length;
+ const ok = im => im.complete && im.naturalWidth > 0;
+ let live = false;
+ const check = () => { if (!live && imgs.every(ok)) { live = true; stage.classList.add('live'); } };
+ imgs.forEach(im => im.addEventListener('load', check)); check();
  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
  let t = 0, last = performance.now(), paused = false;
  const speed = reduce ? 2.2 : 6.5;          // frames per second through the sway
@@ -123,9 +134,10 @@ a{color:var(--ink)}
   if (!paused && !document.hidden) t += dt * speed;
   const cyc = 2 * (N - 1), p = t % cyc, pos = p < N - 1 ? p : cyc - p;   // ping-pong
   const i = Math.floor(pos), a = pos - i, j = Math.min(N - 1, i + 1);
+  if (!live) { requestAnimationFrame(frame); return; }
   cx.clearRect(0, 0, cv.width, cv.height);
-  if (imgs[i].complete && imgs[i].naturalWidth) { cx.globalAlpha = 1; cx.drawImage(imgs[i], 0, 0, cv.width, cv.height); }
-  if (a > 0.01 && imgs[j].complete && imgs[j].naturalWidth) { cx.globalAlpha = a; cx.drawImage(imgs[j], 0, 0, cv.width, cv.height); }
+  if (ok(imgs[i])) { cx.globalAlpha = 1; cx.drawImage(imgs[i], 0, 0, cv.width, cv.height); }
+  if (a > 0.01 && ok(imgs[j])) { cx.globalAlpha = a; cx.drawImage(imgs[j], 0, 0, cv.width, cv.height); }
   requestAnimationFrame(frame);
  }
  requestAnimationFrame(frame);
