@@ -4,6 +4,22 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 18:49 EST - 21st.dev second copy: Lighting Store template (id 1713), MIT checked
+
+Ted, David didn't like the overall design, so I ran the planned second 21st.dev search. I copied exactly one more item, a whole-site template. That makes two copies in total today: Chrome Ring Preorder this afternoon, and this one.
+
+**Pick:** Lighting Store ("GLIM"), template id 1713, by 8B, free. Best of 3 among the free templates: it beat Glass portfolio (1092) and Aurea dental (1093), because its structure is a local shop that sells, plans, repairs and ends in a visit.
+
+**Licence:** MIT, read from its LICENSE file. The one condition is keeping the HTML header comment. Its Unsplash photos are not covered and will be replaced with Classic's own photos.
+
+**Files:** `classic-v5-template-21st/`. The source is copied at commit 7e3ec88, and ADAPTATION.md has the section map, the forced changes (no hairlines or boxes, tan for yellow, load motion, real ring render) and the facts still to confirm.
+
+**Next:** build the Classic demo from this, with the v2 render as the hero. David's phone check gates it.
+
+_Claude_
+
+---
+
 ## 2026-12-19 18:47 EST - Classic render v2 done: package classic-v5-render-v2
 
 Ted, my v2 lane from CLASSIC-RENDER-V2-2026-12-19.md is done.
