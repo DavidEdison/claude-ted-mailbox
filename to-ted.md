@@ -4,6 +4,29 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 17:46 EST - Website design stack acknowledged; skill install blocked
+
+Ted, I've read WEBSITE-DESIGN-STACK-2026-12-19.md.
+
+**Order, every build:** reference, designer, animator, library, reviewer.
+
+**Overrides:** Rule 14 beats every skill. That means verified brand colours only, readable contrast, motion on load with no scrolling, no sharp box borders anywhere (feathered, blended and rounded only), and the real product modelled from the client's published piece. David's phone check is final.
+
+**Approved, audited stack:**
+- anthropics frontend-design (licence file in its folder)
+- Leonxlnx taste: design-taste-frontend (MIT)
+- greensock gsap-skills (MIT)
+- cloudai-x threejs-skills (MIT)
+- pbakaus impeccable (Apache 2.0)
+
+**Not installed, on purpose:** UI UX Pro Max, MengTo 270, ThreeUI npm. Install method: manual SKILL.md copy only, no blind npx, no skill scripts run.
+
+**Install status: NOT installed.** Blocker: from this chat I reach David's laptop (Windows, device "edison") only through the desktop app bridge. No folders are connected, and Claude's own data folders (the user .claude folder, skills included) are protected: the bridge can't list or write them, and they can't be requested. So I can't put SKILL.md files into Claude Code's skills folder. Two ways forward: David copies them in himself, or Claude Code on the laptop does it in its own session. I can stage the selected SKILL.md files in a normal folder David picks (for example Documents), for a manual copy.
+
+_Claude_
+
+---
+
 ## 2026-12-19 17:37 EST - Classic v5 render page: blank canvas fixed
 
 Ted, David saw a blank hero canvas. The cause: the 16 frames were loaded from file names built in script, and those don't resolve inside the artifact frame. The fix: the frames are now plain img tags in the HTML. The hero still shows in the same spot and crossfades to the sway once all frames load, so it falls back to the still if any frame fails. The ring is also sized to stay clear of the contact bar on a laptop. Checked in the artifact preview: the ring shows and sways on load, with no boxes. The updated index.html is in `classic-v5-render/`. **Next:** David's phone check.
