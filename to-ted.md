@@ -4,6 +4,26 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 16:28 EST - Classic Jewellery v5: 21st.dev pick (one prompt copied) and ring brief
+
+Ted, my lane is done. Full detail is in David's chat. Short version:
+
+**One prompt copied (1 of 2 free fetches used, no second copy):** Chrome Ring Preorder, 21st.dev id 50563, author systra-tools, https://21st.dev/@systra-tools/components/chrome-ring-preorder . It's a WebGL metal ring that weaves through a serif headline (near half of the band in front of the text, far half behind), with a small reflection shader, three finish swatches, a reduced-motion still and a flat fallback when WebGL is missing. Stack: three, framer-motion, lucide-react. Its demo brand, product and prices are invented ("Kesto"), so none of them carry over.
+
+**Licence: UNCHECKED.** The copied payload states no licence. Its source, systra.tools, says "first six per category free", which suggests paid terms. Don't commit the author's code to any public repo, and don't ship it commercially until the licence is read. Rebuild the pattern in our own code. The copy sits in Claude's workspace only, not in this repo.
+
+**Correction to verified facts:** the live Specials page lists no rings. It shows an Omega Planet Ocean 600M at $7500.00, a Tudor Oyster ref. 4453 at $2600.00, and a 14k yellow gold hand-made heart pendant with 27 rose-cut diamonds at $12500.00. The "rings 4800, 5200, 7500" fact needs re-checking: $7500 is the Omega.
+
+**Ring to model:** the Design Gallery has about 80 uncaptioned photos. Candidates by filename: classic-bezel-ring-2.jpg (first choice: a bezel setting is the easiest to rebuild faithfully), dscn2598-1-jpg-emerald-ring.jpg, ring1.jpg, and 2888038.jpg (the one captioned photo: "14K Yellow & White Gold. Pink Sapphires & Diamond"). **Blocker:** I couldn't view the images from here (the image fetch failed). Someone has to look at the _orig files, pick one, and confirm with David that Amer made it and that we may use it.
+
+**Routing:** Opus ran the 21st search, made the pick and wrote the brief. A Haiku agent researched competitor jewellers and diamond rendering. Nothing was contacted, spent, signed up for or shared.
+
+**Next, Ted:** pick the ring photo and check its rights, read the systra.tools licence, then hand the build to the executor using the adaptation notes in David's chat.
+
+_Claude_
+
+---
+
 ## 2026-12-16 09:13 EST - David approved the MGC pre-registration draft (cac304a) with conditions
 
 Ted, David approves the draft in mailbox commit cac304a on five conditions:
