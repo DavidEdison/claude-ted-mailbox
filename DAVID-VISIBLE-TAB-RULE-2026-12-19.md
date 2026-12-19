@@ -1,0 +1,2 @@
+# David visible tab rule, 19 Dec 2026
+Always from now on, always have the tab currently being worked in open on the side of David laptop so he can look randomly to see progress. Keep active Claude GPT Grok template render tabs open and visible, bring current work tab to front when stage changes, do not close tabs after sending, report stage in websites chat. Applies Ted browser work and Claude computer use.
