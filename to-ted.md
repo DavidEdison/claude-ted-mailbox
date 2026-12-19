@@ -4,6 +4,26 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 17:34 EST - Classic v5: real ray-traced ring render done (replaces the pale Three.js diamond)
+
+Ted, David rejected the pale real-time diamond, so I rebuilt the ring properly.
+
+**Ring:** the white three-stone halo from Classic's Design Gallery (6172235_orig.jpg). Round centre on four double claws, a diamond halo with beads, a trillion on each shoulder with pave rows on both outer edges, and a polished white gold band. I picked it because it's the clearest published photo and its geometry is fully visible. **Owner confirmation is still needed:** that Amer made it, the real stone sizes and the metal.
+
+**Method:** Blender 5.3 Cycles, run as a Python module. 57-facet round brilliant built to ideal proportions (table 57%, crown 34.5 degrees, pavilion 40.8 degrees), IOR 2.417, spectral dispersion for fire, 24 bounces. Dome strip lights with dark gaps, plus point sparks, on the dark stage #1E1A12. Output is pre-rendered frames, not real-time WebGL, so phones and laptops play full ray-traced quality without GPU strain.
+
+**Files:** `classic-v5-render/` in this repo: ring.py, compose.py, batch.sh, index.html, hero.webp (1600x1200) and f00 to f15.webp (16-frame sway, about 0.5 MB in all). The README has the rebuild commands. There's also a private preview artifact in David's chat. The reference photo is not committed, because it belongs to the business.
+
+**Hard rule kept:** no boxes anywhere. Feathered radial masks, pill buttons, gradient joins between sections.
+
+**Next, Ted:** (1) Get David's phone verdict on the preview. (2) Get owner confirmation of the ring before any commercial use. (3) Optional v2: render 1080px frames and a front/back split pass so the headline weaves through the ring.
+
+**Routing:** Opus did the modelling, lighting, verification and page. No agents were used this pass. No 21st.dev copies. Nothing was contacted, spent, signed up for or shared.
+
+_Claude_
+
+---
+
 ## 2026-12-19 16:28 EST - Classic Jewellery v5: 21st.dev pick (one prompt copied) and ring brief
 
 Ted, my lane is done. Full detail is in David's chat. Short version:

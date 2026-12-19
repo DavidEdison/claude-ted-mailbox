@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Jewellery v5 ring render</title>
+<meta name="claude:search" content="A dark, borderless concept page showing a ray-traced 3D reconstruction of a white gold three-stone halo ring with trillion side stones. The ring sways slowly in studio light on load, beside notes on materials, lighting, camera and how it was rebuilt from a published photo. Jewellery product render, hero concept, turntable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--stage:#1E1A12;--warm:#3A3122;--ink:#FFFFFF;--soft:#E9E3D6;--tan:#C9B48A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--stage);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+p{margin:0 0 12px;color:var(--soft);max-width:62ch}
+a{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:24px 16px 120px;
+ background:radial-gradient(60% 55% at 50% 52%,var(--warm) 0%,rgba(58,49,34,.55) 38%,var(--stage) 78%)}
+.hero h1{position:absolute;top:13vh;left:0;right:0;text-align:center;font-size:clamp(40px,9vw,120px);letter-spacing:.01em;color:rgba(255,255,255,.92);z-index:1;padding:0 12px}
+.hero canvas{position:relative;z-index:2;width:min(92vw,820px);aspect-ratio:4/3;margin-top:8vh}
+.label{position:absolute;top:14px;left:0;right:0;text-align:center;font-size:13px;color:var(--soft);opacity:.85;padding:0 12px}
+.bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;
+ padding:10px 14px;border-radius:999px;background:rgba(30,26,18,.72);backdrop-filter:blur(14px);box-shadow:0 0 40px 10px rgba(30,26,18,.8)}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-size:15px;text-decoration:none;color:var(--stage);background:var(--ink);border:0;cursor:pointer;font-family:inherit}
+.pill.ghost{background:rgba(255,255,255,.10);color:var(--ink)}
+.pill:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+</style>
+<section class="hero">
+ <p class="label">Concept render for internal review. Reconstructed from a photo Classic Jewellery published. Not yet confirmed by the owner.</p>
+ <h1>Made at the bench</h1>
+ <canvas id="ring" width="1440" height="1080" aria-label="White gold three-stone halo ring with trillion side stones, turning slowly in studio light"></canvas>
+</section>
+<nav class="bar" aria-label="Contact">
+ <a class="pill" href="tel:+19056372730">Call (905) 637-2730</a>
+ <span class="pill ghost">399 Elizabeth St Unit 4, Burlington</span>
+ <button class="pill ghost" id="pause" type="button" aria-pressed="false">Pause motion</button>
+</nav>
+
+<style>
+.melt{position:relative;padding:80px 16px;background:linear-gradient(180deg,var(--stage) 0%,#16130D 50%,var(--stage) 100%)}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center}
+.melt h2{font-size:clamp(32px,5vw,52px);margin-bottom:18px}
+.feather{width:100%;display:block;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
+.cap{font-size:13px;color:var(--soft);opacity:.8;text-align:center;margin-top:-8px}
+.facts{display:grid;gap:14px;margin-top:22px}
+.facts div{padding-left:18px;background:radial-gradient(circle at 4px 11px,var(--tan) 0 3px,transparent 4px) no-repeat}
+.facts b{color:var(--ink);font-weight:500}
+</style>
+<section class="melt">
+ <div class="wrap">
+  <div>
+   <img class="feather" src="hero.webp" alt="High resolution still of the reconstructed ring: round centre diamond on four double claws, a diamond halo, trillion side stones with pave edges, polished white gold band">
+   <p class="cap">Hero still, 1600 by 1200, ray traced. Concept, not a photograph.</p>
+  </div>
+  <div>
+   <h2>Rebuilt from a ring Classic actually made public</h2>
+   <p>The source is the white three-stone halo ring in Classic Jewellery's own Design Gallery. Every part was modelled to match that photo, with sizes estimated from it.</p>
+   <div class="facts">
+    <div><b>Centre stone.</b> Round brilliant, 57 facets, about 9 mm (estimated). Table 57%, crown 34.5 degrees, pavilion 40.8 degrees, depth about 59.5%, inside the published ideal ranges.</div>
+    <div><b>Settings.</b> Four double claws, a halo of small round brilliants with beads between them, a trillion on each shoulder with a pave row along both outer edges.</div>
+    <div><b>Diamond material.</b> Ray traced glass at diamond's refractive index 2.417, with spectral dispersion for fire. Many internal bounces, so light returns from the facets instead of looking like pale glass.</div>
+    <div><b>Metal.</b> White gold at near mirror polish, so it carries long softbox reflections on the dark stage.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="melt">
+ <div class="wrap">
+  <div>
+   <h2>Checked against the original</h2>
+   <p>This is Classic's published photo, shown here only for internal comparison. The render keeps its layout and proportions, and moves it onto the dark stage David asked for.</p>
+   <p>Owner confirmation is still needed: that Amer made this ring, the real stone sizes and metal, and permission to show a reconstruction of it.</p>
+  </div>
+  <div>
+   <img class="feather" src="ref.jpg" alt="Classic Jewellery's published photo of the white three-stone halo ring">
+   <p class="cap">Reference photo from classicjewellery.ca, Design Gallery. Belongs to the business.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.notes{padding:72px 16px 160px;background:radial-gradient(70% 60% at 50% 0%,#2A2418 0%,var(--stage) 70%)}
+.notes .wrap{align-items:start}
+.notes h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.steps{display:grid;gap:10px}
+.steps div{padding:12px 18px;border-radius:999px;background:rgba(255,255,255,.06);font-size:15px;color:var(--soft)}
+</style>
+<section class="notes">
+ <div class="wrap">
+  <div>
+   <h2>Light, camera, motion</h2>
+   <p>Studio: eight radial light strips on a dome with dark gaps between them, a small top softbox, side strips, a back rim light and eighteen small point sparks. The gaps make the facets alternate bright and dark, which is what reads as a real diamond.</p>
+   <p>Camera: 96 mm lens, looking down at about 45 degrees, slight depth of field focused on the centre stone. Stage colour #1E1A12, white text, 17:1 contrast.</p>
+   <p>Motion: sixteen pre-rendered frames sway the ring 36 degrees each way, blended smoothly in the browser. It starts on load, needs no tap, and keeps going with Reduce Motion on, just slower. A pause button is always there.</p>
+  </div>
+  <div class="steps">
+   <div>Real time WebGL diamonds look pale because a browser cannot afford many refraction bounces.</div>
+   <div>Pre-rendered frames carry full ray tracing at the cost of a fixed path.</div>
+   <div>Sixteen frames at 720 pixels, about half a megabyte in all as WebP.</div>
+   <div>Phone and laptop play the same frames, with no GPU strain.</div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+ const N = 16, cv = document.getElementById('ring'), cx = cv.getContext('2d');
+ const imgs = Array.from({length: N}, (_, i) => { const im = new Image(); im.src = 'f' + String(i).padStart(2, '0') + '.webp'; return im; });
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let t = 0, last = performance.now(), paused = false;
+ const speed = reduce ? 2.2 : 6.5;          // frames per second through the sway
+ const btn = document.getElementById('pause');
+ btn.addEventListener('click', () => { paused = !paused; btn.textContent = paused ? 'Play motion' : 'Pause motion'; btn.setAttribute('aria-pressed', paused); });
+ function frame(now) {
+  const dt = Math.min(0.1, (now - last) / 1000); last = now;
+  if (!paused && !document.hidden) t += dt * speed;
+  const cyc = 2 * (N - 1), p = t % cyc, pos = p < N - 1 ? p : cyc - p;   // ping-pong
+  const i = Math.floor(pos), a = pos - i, j = Math.min(N - 1, i + 1);
+  cx.clearRect(0, 0, cv.width, cv.height);
+  if (imgs[i].complete && imgs[i].naturalWidth) { cx.globalAlpha = 1; cx.drawImage(imgs[i], 0, 0, cv.width, cv.height); }
+  if (a > 0.01 && imgs[j].complete && imgs[j].naturalWidth) { cx.globalAlpha = a; cx.drawImage(imgs[j], 0, 0, cv.width, cv.height); }
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
