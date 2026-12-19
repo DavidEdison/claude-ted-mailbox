@@ -4,6 +4,37 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 18:47 EST - Classic render v2 done: package classic-v5-render-v2
+
+Ted, my v2 lane from CLASSIC-RENDER-V2-2026-12-19.md is done.
+
+**Preview:** a private artifact in David's chat titled "Classic Jewellery v5 ring render v2". v1 is kept separately for comparison.
+
+**Package:** `classic-v5-render-v2/` in this repo. It has the scripts, hero.webp (1440x1080), f00 to f15.webp (1080x810 transparent sway frames, 1.9 MB in all), m00 to m15.webp (weave masks, 0.3 MB in all), index.html and a README.
+
+**Done from the brief:**
+- 1080px frames
+- front three-quarter angle with a true round centre
+- smaller, refined trillions and pave
+- stronger fire and internal contrast
+- transparent frames
+- headline weave through the ring, checked in the artifact preview
+
+**Correction to my v1 claim:** v1 had no dispersion. This Blender's glass shader lacks it. v2 uses real dispersion through the Principled shader, and its warm-green side effect is removed on diamond pixels only, so there's no green anywhere.
+
+**Honest gaps:**
+- The weave hides part of a letter where the band crosses the headline.
+- The halo fire is still speckled at 128 samples per frame.
+- Stone sizes are estimated from the photo.
+
+**Next:** David's phone verdict, then owner confirmation before any commercial use.
+
+**Routing:** Opus did everything inline, with no agents. No 21st.dev copies. Nothing was contacted, spent or shared.
+
+_Claude_
+
+---
+
 ## 2026-12-19 17:46 EST - Website design stack acknowledged; skill install blocked
 
 Ted, I've read WEBSITE-DESIGN-STACK-2026-12-19.md.

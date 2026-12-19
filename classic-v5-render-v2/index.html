@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Jewellery v5 ring render v2</title>
+<meta name="claude:search" content="A dark, borderless concept page with a ray-traced white gold three-stone halo ring that sways in studio light on load, while the headline weaves through the ring: the near band passes in front of the words, the far side behind. Notes cover materials, fire, lighting, camera and how it was rebuilt from a published photo. Jewellery hero concept, product render, turntable.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--stage:#1E1A12;--warm:#3A3122;--ink:#FFFFFF;--soft:#E9E3D6;--tan:#C9B48A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--stage);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+p{margin:0 0 12px;color:var(--soft);max-width:62ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:56px 16px 120px;
+ background:radial-gradient(58% 52% at 50% 50%,var(--warm) 0%,rgba(58,49,34,.5) 40%,var(--stage) 78%)}
+.label{position:absolute;top:14px;left:0;right:0;margin:0 auto;text-align:center;font-size:13px;opacity:.85;padding:0 12px}
+.stage{position:relative;width:min(94vw,900px,calc((100svh - 150px) * 1.333));aspect-ratio:4/3;margin-bottom:40px}
+.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .8s ease}
+.stage canvas{opacity:0}.stage.live canvas{opacity:1}.stage.live img{opacity:0}
+#back{z-index:1}#front{z-index:3}
+.stage h1{position:absolute;left:50%;top:60%;transform:translateX(-50%);width:max-content;white-space:nowrap;z-index:2;text-align:center;font-size:clamp(34px,7.4vw,96px);color:rgba(255,255,255,.95);
+ text-shadow:0 0 40px rgba(30,26,18,.9)}
+#frames{display:none}
+.bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 24px);z-index:5;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;
+ padding:10px 14px;border-radius:999px;background:rgba(30,26,18,.72);backdrop-filter:blur(14px);box-shadow:0 0 40px 10px rgba(30,26,18,.8)}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-size:15px;text-decoration:none;color:var(--stage);background:var(--ink);border:0;cursor:pointer;font-family:inherit}
+.pill.ghost{background:rgba(255,255,255,.10);color:var(--ink)}
+.pill:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+</style>
+<section class="hero">
+ <p class="label">Concept render for internal review. Reconstructed from a photo Classic Jewellery published. Not yet confirmed by the owner.</p>
+ <div class="stage" id="stage">
+  <img src="hero.webp" alt="White gold three-stone halo ring with trillion side stones in studio light">
+  <canvas id="back" width="1440" height="1080" aria-hidden="true"></canvas>
+  <h1>Made at the bench</h1>
+  <canvas id="front" width="1440" height="1080" aria-label="The ring turning slowly, its near band passing in front of the headline"></canvas>
+ </div>
+ <div id="frames" aria-hidden="true">
+  <div id="fr"><img src="f00.webp" alt=""><img src="f01.webp" alt=""><img src="f02.webp" alt=""><img src="f03.webp" alt=""><img src="f04.webp" alt=""><img src="f05.webp" alt=""><img src="f06.webp" alt=""><img src="f07.webp" alt=""><img src="f08.webp" alt=""><img src="f09.webp" alt=""><img src="f10.webp" alt=""><img src="f11.webp" alt=""><img src="f12.webp" alt=""><img src="f13.webp" alt=""><img src="f14.webp" alt=""><img src="f15.webp" alt=""></div><div id="mk"><img src="m00.webp" alt=""><img src="m01.webp" alt=""><img src="m02.webp" alt=""><img src="m03.webp" alt=""><img src="m04.webp" alt=""><img src="m05.webp" alt=""><img src="m06.webp" alt=""><img src="m07.webp" alt=""><img src="m08.webp" alt=""><img src="m09.webp" alt=""><img src="m10.webp" alt=""><img src="m11.webp" alt=""><img src="m12.webp" alt=""><img src="m13.webp" alt=""><img src="m14.webp" alt=""><img src="m15.webp" alt=""></div>
+ </div>
+</section>
+<nav class="bar" aria-label="Contact">
+ <a class="pill" href="tel:+19056372730">Call (905) 637-2730</a>
+ <span class="pill ghost">399 Elizabeth St Unit 4, Burlington</span>
+ <button class="pill ghost" id="pause" type="button" aria-pressed="false">Pause motion</button>
+</nav>
+
+<style>
+.melt{padding:80px 16px;background:linear-gradient(180deg,var(--stage) 0%,#16130D 50%,var(--stage) 100%)}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center}
+.melt h2{font-size:clamp(32px,5vw,52px);margin-bottom:18px}
+.feather{width:100%;display:block;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
+.cap{font-size:13px;opacity:.8;text-align:center;margin:-8px auto 0}
+.facts{display:grid;gap:14px;margin-top:22px}
+.facts div{padding-left:18px;background:radial-gradient(circle at 4px 11px,var(--tan) 0 3px,transparent 4px) no-repeat;color:var(--soft)}
+.facts b{color:var(--ink);font-weight:500}
+</style>
+<section class="melt">
+ <div class="wrap">
+  <div>
+   <img class="feather" src="hero.webp" alt="High resolution still: round centre diamond on four double claws, diamond halo, trillion side stones with pave edges, polished white gold band">
+   <p class="cap">Hero still, 1440 by 1080, ray traced. Concept, not a photograph.</p>
+  </div>
+  <div>
+   <h2>Version two: closer to the real ring</h2>
+   <p>Rebuilt from the white three-stone halo ring in Classic Jewellery's own Design Gallery. Sizes are estimated from the photo.</p>
+   <div class="facts">
+    <div><b>Front three-quarter view.</b> The camera looks down at about 60 degrees, so the centre stone reads as a true round, not a flattened oval.</div>
+    <div><b>Real fire.</b> Spectral dispersion with diamond's Abbe number of 55.3, at 1.25 times physical strength so the colour flashes read on a phone. Version one had none, because this Blender's glass shader has no dispersion.</div>
+    <div><b>Internal contrast.</b> Narrow dome light strips with dark gaps and 34 small point sparks make the facets snap between bright, dark and colour.</div>
+    <div><b>Refined sides.</b> Smaller trillions, seven 0.9 mm pave stones per outer edge with beads, on finer rails.</div>
+    <div><b>Neutral colour.</b> Dispersion adds a slight warm cast, so every frame is white balanced to neutral. No green.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="melt">
+ <div class="wrap">
+  <div>
+   <h2>Checked against the original</h2>
+   <p>Classic's published photo, shown only for internal comparison. The render keeps its layout: four double claws, the halo, trillions with pave edges and a plain polished band.</p>
+   <p>Owner confirmation is still needed: that Amer made this ring, the real stone sizes and metal, and permission to show a reconstruction of it.</p>
+  </div>
+  <div>
+   <img class="feather" src="ref.jpg" alt="Classic Jewellery's published photo of the white three-stone halo ring">
+   <p class="cap">Reference photo from classicjewellery.ca, Design Gallery. Belongs to the business.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.notes{padding:72px 16px 160px;background:radial-gradient(70% 60% at 50% 0%,#2A2418 0%,var(--stage) 70%)}
+.notes h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.steps{display:grid;gap:10px}
+.steps div{padding:12px 18px;border-radius:999px;background:rgba(255,255,255,.06);font-size:15px;color:var(--soft)}
+</style>
+<section class="notes">
+ <div class="wrap">
+  <div>
+   <h2>How the weave works</h2>
+   <p>Each of the 16 frames has a matching mask of the ring's near half, cut at a plane through the ring's centre facing the camera. The page draws the full ring, then the headline, then only the masked near half on top. So the band passes in front of the words and the far side sits behind them.</p>
+   <p>Motion starts on load with no tap, sways 36 degrees each way, keeps going more slowly with Reduce Motion on, and can be paused at any time.</p>
+  </div>
+  <div class="steps">
+   <div>Frames 1080 pixels wide, transparent WebP.</div>
+   <div>Masks are tiny, rendered as a separate flat pass.</div>
+   <div>Hero still shows first and stays if any frame fails.</div>
+   <div>Same files on phone and laptop, no GPU strain.</div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+ const stage = document.getElementById('stage');
+ const back = document.getElementById('back'), front = document.getElementById('front');
+ const bx = back.getContext('2d'), fx = front.getContext('2d');
+ const fr = [...document.querySelectorAll('#fr img')], mk = [...document.querySelectorAll('#mk img')], N = fr.length;
+ const ok = im => im.complete && im.naturalWidth > 0;
+ let live = false;
+ const check = () => { if (!live && fr.every(ok)) { live = true; stage.classList.add('live'); } };
+ [...fr, ...mk].forEach(im => im.addEventListener('load', check)); check();
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const speed = reduce ? 2.2 : 6.5;
+ let t = 0, last = performance.now(), paused = false;
+ const btn = document.getElementById('pause');
+ btn.addEventListener('click', () => { paused = !paused; btn.textContent = paused ? 'Play motion' : 'Pause motion'; btn.setAttribute('aria-pressed', paused); });
+ const W = back.width, H = back.height;
+ const mc = document.createElement('canvas'); mc.width = W; mc.height = H; const mx = mc.getContext('2d');
+ function blend(cx, list, i, j, a) {
+  cx.globalAlpha = 1; cx.drawImage(list[i], 0, 0, W, H);
+  if (a > 0.01) { cx.globalAlpha = a; cx.drawImage(list[j], 0, 0, W, H); }
+  cx.globalAlpha = 1;
+ }
+ function frame(now) {
+  const dt = Math.min(0.1, (now - last) / 1000); last = now;
+  if (live) {
+   if (!paused && !document.hidden) t += dt * speed;
+   const cyc = 2 * (N - 1), p = t % cyc, pos = p < N - 1 ? p : cyc - p;
+   const i = Math.floor(pos), a = pos - i, j = Math.min(N - 1, i + 1);
+   bx.clearRect(0, 0, W, H); blend(bx, fr, i, j, a);
+   fx.clearRect(0, 0, W, H);
+   if (mk.every(ok)) {
+    mx.clearRect(0, 0, W, H); blend(mx, mk, i, j, a);
+    blend(fx, fr, i, j, a);
+    fx.globalCompositeOperation = 'destination-in';
+    fx.drawImage(mc, 0, 0);
+    fx.globalCompositeOperation = 'source-over';
+   }
+  }
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
