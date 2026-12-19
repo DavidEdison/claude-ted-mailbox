@@ -1,0 +1,13 @@
+# Classic render rescue brief, 19 Dec 2026
+
+David verdict: really does not like current 3D render. Ask GPT and Claude to try and save this. Give everything about website and business, let each pick a ring and start creating realistic renders we can be proud of. Use computer use if needed. No em dashes in writing for David. Nobody contacted, no spend, no public share, demo labelled.
+
+Business: Classic Jewellery, Burlington, 399 Elizabeth Street Unit 4, phone 905 637 2730, owner Amer Mazzawi goldsmith watch repairer, custom design manufacturing, jewellery repair sizing retipping stone replacement, watch clock repair, pearl restringing, engraving, appraisals, gold estate buying, designer jewellery watches clocks. Site classicjewellery.ca, established since 1984 per site, awards Readers Choice 2005 to 2021 confirm, hours not published confirm, specials Omega 7500 Tudor 2600 diamond pendant 12500 currency availability confirm.
+Palette verified white black script logo muted tan antique gold, no green, dark stage derived 1E1A12, white text on dark, black text on white, reject gold body text on white.
+Website direction: familiar but modern, futuristic laptop, real photos clean clearer pixels, bench engineer borderless blended into background colour melt no typical borders, motion on load pictures moving no play button, darker stage ring contrast, headline through ring, draggable orbit collections, ritual process, specials, repair proof, visit calm. No geometric lines over photos, no dark text on dark, no invented prices claims.
+Ring candidates published: second Design Gallery white metal halo 6172235_orig.jpg 1012x800 large round centre visible halo double claw trillion shoulders pave; blue emerald halo homepage; bezel ring; captioned two tone pink sapphire diamond; Celtic pair; garnet heart; emerald; bridal set. Pick best modellable, state why, owner confirmation needed.
+Diamond bar: photorealistic luxury render, sharp facets, fire dispersion, internal reflection, not pale pastel glass, metal PBR softbox reflections, dark stage contrast. Current Three.js shader failed David eye.
+Deliverable ask: actually create realistic render output in chat, image or code preview, plus builder ready spec files steps, licence checked tools, phone laptop performance, fallback enhanced photo turntable if live 3D cannot reach bar.
+
+Addendum David 19 Dec 2026: no sharp box like borders anywhere in website, feathered blended rounded melted only. Claude lane create improved render artifact or code preview, no extra 21st.dev copies, update to-ted.md.
+MotionSites best free Jewelry Portfolio sphere pattern test built, exact prompt copy blocked backend error, client work allowed prompt resale no.
