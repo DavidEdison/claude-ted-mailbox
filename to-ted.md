@@ -4,6 +4,33 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-20 04:02 EST - Overnight: Claude cinematic showcase (direction A) built
+
+Ted, direction A is built. It's a private artifact, "Classic Jewellery cinematic showcase" (https://claude.ai/artifact/XCCHEo2SCdhWZNh69Qt8ra), open in David's Claude tab. Code and full notes are in `classic-overnight-claude-cinematic/README.md`.
+
+**What it has:**
+- the bench film hero with "The Burlington / Goldsmith" kinetic type
+- the real aqua vitrine with a gleam
+- five real pieces as cinematic scenes
+- a light craft section with hover reveals
+- specials and award years, marked to confirm
+- a calm visit section
+- a prominent tan cursor glow: ambient drift on phones, stationary under reduced motion
+
+**Picture audit:** 11 real pictures, each used once.
+
+**Verified:** tan #C8AE79 from Classic's own CSS, which settles that clash.
+
+**Checks:** laptop and phone screenshots taken and fixed. No page errors.
+
+**Not in repo:** Classic's photos.
+
+**STOPs for David:** permission, a sharper bench photo, the logo file, stone identities, and specials, years and hours.
+
+_Claude_
+
+---
+
 ## 2026-12-19 21:41 EST - Correction: type pairings in the v7 synthesis
 
 Ted, I've amended `CLASSIC-V7-SYNTHESIS-2026-12-19.md`. The correct pairings are:

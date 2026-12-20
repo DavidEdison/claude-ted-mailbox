@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Jewellery, cinematic showcase</title>
+<meta name="claude:search" content="A cinematic concept website for a Burlington goldsmith's jewellery shop: a full-bleed film shot of the goldsmith at his bench with an oversized headline, a real ring in a dark vitrine with a gleam across the metal, scene-by-scene cuts of real pieces, a light editorial craft list, specials, awards and a calm visit section, with a tan glow that follows the cursor. Luxury jeweller landing page, dark cinematic editorial.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=Cookie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lenis.css">
+<style>
+:root{color-scheme:dark;--black:#0B0A08;--stage:#1E1A12;--tan:#C8AE79;--white:#FFFFFF;--soft:#E7E1D3;--paper:#F7F5F1;--ink:#0B0B0B;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--black);color:var(--white);font:16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){.line>span{transform:none}.title p{opacity:1}.film img{transform:scale(1.04);filter:saturate(.8) contrast(1.08) brightness(.7)}.grain{display:none}.sweep{display:none}}
+</style>
+</head>
+<body>
+
+<style>
+/* cursor glow: two layers, smooth lerp; light sections switch blend so it still reads */
+.glow{position:fixed;left:0;top:0;z-index:40;pointer-events:none;border-radius:50%;will-change:transform;mix-blend-mode:screen;transition:opacity .6s var(--ease)}
+.glow.halo{width:72vmax;height:72vmax;margin:-36vmax 0 0 -36vmax;background:radial-gradient(circle,rgba(200,174,121,.34) 0%,rgba(200,174,121,.14) 28%,rgba(200,174,121,.04) 50%,transparent 66%)}
+.glow.core{width:22vmax;height:22vmax;margin:-11vmax 0 0 -11vmax;background:radial-gradient(circle,rgba(232,214,170,.42) 0%,rgba(200,174,121,.12) 45%,transparent 70%)}
+body.onlight .glow{mix-blend-mode:multiply}
+body.onlight .glow.halo{background:radial-gradient(circle,rgba(200,174,121,.42) 0%,rgba(200,174,121,.16) 30%,transparent 62%)}
+body.onlight .glow.core{opacity:.55}
+.demo .ds{display:none}@media(max-width:720px){.demo .dl{display:none}.demo .ds{display:inline}.demo{font-size:11px;padding:5px 11px;left:10px;bottom:10px}}
+.demo{position:fixed;left:16px;bottom:14px;z-index:45;font-size:12px;color:var(--soft);padding:7px 14px;border-radius:999px;background:rgba(11,10,8,.6);backdrop-filter:blur(10px);max-width:calc(100vw - 32px)}
+.top{position:fixed;inset:0 0 auto;z-index:45;display:flex;align-items:center;justify-content:space-between;padding:14px 22px 34px;pointer-events:none;background:linear-gradient(180deg,rgba(11,10,8,.82) 0%,rgba(11,10,8,.45) 55%,transparent 100%);transition:background .5s}
+.top.light{background:linear-gradient(180deg,rgba(247,245,241,.92) 0%,rgba(247,245,241,.55) 55%,transparent 100%)}
+.top.light .mark{color:var(--ink);text-shadow:none}.top.light .nav a{background:rgba(11,11,11,.07);color:var(--ink)}.top.light .nav .call{background:var(--ink);color:var(--white)}
+.top>*{pointer-events:auto}
+.mark{font-family:Cookie,cursive;font-size:40px;line-height:1;text-decoration:none;color:var(--white);text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a{font-size:14px;text-decoration:none;padding:10px 16px;border-radius:999px;background:rgba(11,10,8,.45);backdrop-filter:blur(10px)}
+.nav .call{background:var(--white);color:var(--ink);font-weight:600}
+@media(max-width:720px){.nav a:not(.call){display:none}.mark{font-size:34px}}
+</style>
+<div class="glow halo" id="gh" aria-hidden="true"></div>
+<div class="glow core" id="gc" aria-hidden="true"></div>
+<header class="top">
+ <a class="mark" href="#top" aria-label="Classic Jewellery, top of page">Classic Jewellery</a>
+ <nav class="nav" aria-label="Sections"><a href="#pieces">Pieces</a><a href="#craft">Craft</a><a href="#specials">Specials</a><a href="#visit">Visit</a><a class="call mag" href="tel:+19056372730">Call</a></nav>
+</header>
+<p class="demo"><span class="dl">Concept showcase, not the live site. Photos from classicjewellery.ca, enhanced; permission needed.</span><span class="ds">Concept, not the live site</span></p>
+
+<style>
+.film{position:relative;height:190svh}
+.film .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.film img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scale(var(--fs,1.14));filter:saturate(.8) contrast(1.08) brightness(var(--fb,.78));animation:push 7s var(--ease) both}
+@keyframes push{from{transform:scale(1.22);filter:saturate(.6) contrast(1.1) brightness(.35)}}
+.grade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,8,.92) 0%,rgba(11,10,8,.55) 38%,rgba(11,10,8,.05) 70%),linear-gradient(0deg,rgba(11,10,8,.95) 0%,transparent 40%)}
+.grain{position:absolute;inset:-50%;opacity:.12;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}}
+.title{position:absolute;left:5vw;right:5vw;bottom:8svh;z-index:2}
+.kick{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--tan);margin-bottom:2vh}
+.title h1{font-size:clamp(58px,10.5vw,188px);line-height:.86;letter-spacing:-.02em}
+.line{display:block;overflow:hidden;padding-bottom:.04em}
+.line>span{display:block;transform:translateY(105%);animation:rise 1.25s var(--ease) both}
+.line:nth-child(2)>span{animation-delay:.18s}
+@keyframes rise{to{transform:none}}
+.title p{font-size:clamp(17px,1.6vw,21px);color:var(--soft);max-width:42ch;margin-top:3vh;opacity:0;animation:fade 1s .7s var(--ease) both}
+@keyframes fade{to{opacity:1}}
+.cred{position:absolute;right:16px;bottom:14px;z-index:2;font-size:12px;color:var(--soft);opacity:.7}
+@media(max-width:720px){.film img{object-position:62% 30%}.title{bottom:16svh}.grade{background:linear-gradient(0deg,rgba(11,10,8,.96) 8%,rgba(11,10,8,.55) 48%,rgba(11,10,8,.2) 80%)}.cred{bottom:56px}}
+</style>
+<section class="film" id="top">
+ <div class="pin">
+  <img src="bench.jpg" alt="Amer Mazzawi at his bench, working on a ring under a head loupe" id="bench">
+  <div class="grade"></div><div class="grain" aria-hidden="true"></div>
+  <div class="title">
+   <div class="kick">Burlington, Ontario</div>
+   <h1 class="serif"><span class="line"><span>The Burlington</span></span><span class="line"><span><i>Goldsmith</i></span></span></h1>
+   <p>Jewellery, made personal. Custom design, repairs, and watch and clock repair by goldsmith Amer Mazzawi.</p>
+  </div>
+  <p class="cred">Bench photo: classicjewellery.ca, enhanced</p>
+ </div>
+</section>
+
+<style>
+.vit{position:relative;height:230svh;background:var(--black)}
+.vit .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(60% 55% at 62% 52%,var(--stage) 0%,var(--black) 72%)}
+.big{position:absolute;top:50%;left:0;white-space:nowrap;font-size:clamp(120px,24vw,380px);line-height:1;color:rgba(255,255,255,.06);transform:translate(var(--bx,0),-50%)}
+.piece{position:relative;width:min(60vw,760px);aspect-ratio:760/525;margin-left:14vw;transform:translateY(var(--vy,0)) scale(var(--vs,1))}
+.piece img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 40px 50px rgba(0,0,0,.7))}
+.sweep{position:absolute;inset:0;-webkit-mask:url(aqua.webp) center/contain no-repeat;mask:url(aqua.webp) center/contain no-repeat;
+ background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 48%,rgba(232,214,170,.3) 52%,transparent 64%) 0 0/250% 100% no-repeat;mix-blend-mode:screen;animation:sweep 5.5s 1s var(--ease) infinite}
+@keyframes sweep{0%{background-position:120% 0}55%,100%{background-position:-120% 0}}
+.vcap{position:absolute;left:5vw;bottom:12svh;max-width:min(34ch,80vw)}
+.vcap h2{font-size:clamp(40px,5.6vw,84px);line-height:.95}
+.vcap p{color:var(--soft);margin-top:14px}
+@media(max-width:720px){.piece{width:92vw;margin:0 0 18svh}.vcap{bottom:8svh}}
+</style>
+<section class="vit" id="vitrine">
+ <div class="pin">
+  <div class="big serif" id="big" aria-hidden="true">Made personal. Made personal.</div>
+  <div class="piece" id="piece"><img src="aqua.webp" alt="Emerald-cut blue stone set in a diamond halo on a pave white metal band, from Classic Jewellery's gallery"><div class="sweep" aria-hidden="true"></div></div>
+  <div class="vcap"><h2 class="serif">Held in <i>light</i></h2><p>A blue emerald-cut stone in a diamond halo, photographed at Classic and set here in a dark vitrine. Stone and metal details to confirm.</p></div>
+ </div>
+</section>
+
+<style>
+.cuts{background:var(--black)}
+.scene{position:relative;min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:4vw;padding:12vh 6vw;overflow:hidden}
+.scene:nth-child(even){grid-template-columns:.9fr 1.1fr}
+.scene:nth-child(even) .shot{order:2}
+.shot{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.shot::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(closest-side,rgba(58,49,34,.9),transparent)}
+.shot img{position:relative;max-width:88%;max-height:88%;object-fit:contain;filter:drop-shadow(0 34px 40px rgba(0,0,0,.75));opacity:0;transform:scale(.86) translateY(6vh);transition:opacity 1.1s var(--ease),transform 1.4s var(--ease),filter 1.4s var(--ease)}
+.word{font-size:clamp(56px,10vw,160px);line-height:.9;letter-spacing:-.02em}
+.word span{display:inline-block;opacity:0;transform:translateY(40%);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.scene p{color:var(--soft);max-width:38ch;margin-top:18px;opacity:0;transition:opacity 1s .3s var(--ease)}
+.scene .k{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--tan);margin-bottom:14px;opacity:0;transition:opacity .8s var(--ease)}
+.scene.in .shot img{opacity:1;transform:none}
+.scene.in .word span{opacity:1;transform:none}
+.scene.in p,.scene.in .k{opacity:1}
+@media(max-width:720px){.scene,.scene:nth-child(even){grid-template-columns:1fr;padding:10vh 6vw;gap:2vh}.scene:nth-child(even) .shot{order:0}}
+</style>
+<section class="cuts" id="pieces" aria-label="Pieces from Classic's gallery">
+ <div class="scene"><div class="shot"><img src="solitaire.webp" alt="Round diamond solitaire with diamonds set down a white metal band"></div><div><div class="k">Scene one</div><h2 class="word serif" data-split>Solitaire</h2><p>One stone, lifted on claws, with diamonds set down the shoulders.</p></div></div>
+ <div class="scene"><div class="shot"><img src="pink_bypass.webp" alt="Two pink stones on a two-tone bypass ring with a row of diamonds"></div><div><div class="k">Scene two</div><h2 class="word serif" data-split>Bypass</h2><p>Two pink stones crossing on a two-tone band, a channel of diamonds between them.</p></div></div>
+ <div class="scene"><div class="shot"><img src="sapphire_band.webp" alt="Wide gold band with a blue centre stone between two diamonds and a pave row"></div><div><div class="k">Scene three</div><h2 class="word serif" data-split>Three stones</h2><p>A blue centre between two diamonds, on a wide gold band edged in pave.</p></div></div>
+ <div class="scene"><div class="shot"><img src="ruby_halo.webp" alt="Oval red stone in a diamond halo with clustered side stones on a gold band"></div><div><div class="k">Scene four</div><h2 class="word serif" data-split>Halo</h2><p>An oval red stone ringed in diamonds, with clusters stepping down a yellow gold band.</p></div></div>
+ <div class="scene"><div class="shot"><img src="rose_square.webp" alt="Square pave-set top with filigree sides on a rose gold band"></div><div><div class="k">Scene five</div><h2 class="word serif" data-split>Signet</h2><p>A square of pave and beading, pierced filigree sides, on a solid rose gold band.</p></div></div>
+ <p style="padding:0 6vw 8vh;color:var(--soft);opacity:.7;font-size:13px">All pieces photographed by Classic Jewellery (classicjewellery.ca, Design Gallery). Stone identities and metals to confirm with the owner.</p>
+</section>
+
+<style>
+.craft{background:linear-gradient(180deg,var(--black) 0,#1E1A12 8vh,#6E6555 20vh,#D9D3C6 31vh,var(--paper) 40vh,var(--paper) 100%);color:var(--ink);padding:40vh 6vw 16vh;position:relative}
+.craft h2{font-size:clamp(44px,6.6vw,104px);line-height:.95;max-width:14ch}
+.craft .lead{max-width:52ch;margin-top:20px;color:#2A2A2A}
+.rows{margin-top:9vh}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:3.2vh 0;cursor:default;text-decoration:none}
+.row h3{font-size:clamp(30px,4.6vw,68px);line-height:1;transition:transform .6s var(--ease),color .4s}
+.row span{font-size:15px;color:#4A4A4A;max-width:30ch;text-align:right}
+.row:hover h3{transform:translateX(2vw);color:#6B5A3A}
+.reveal{position:fixed;left:0;top:0;z-index:30;width:min(30vw,380px);aspect-ratio:1;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.8);transition:opacity .4s var(--ease),transform .5s var(--ease)}
+.reveal.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.reveal img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .3s;filter:drop-shadow(0 30px 30px rgba(0,0,0,.25))}
+.reveal img.on{opacity:1}
+@media(max-width:720px){.row{flex-direction:column;gap:6px}.row span{text-align:left}.reveal{display:none}}
+@media(hover:none){.reveal{display:none}}
+</style>
+<section class="craft" id="craft">
+ <h2 class="serif">Made, mended, <i>kept</i></h2>
+ <p class="lead">Everything happens at the bench in the shop: new pieces drawn with you, family pieces brought back, and watches and clocks set running again.</p>
+ <div class="rows" id="rows">
+  <div class="row" data-img="0"><h3 class="serif">Custom design</h3><span>Engagement rings and diamond jewellery, made to your design</span></div>
+  <div class="row" data-img="1"><h3 class="serif">Repairs and sizing</h3><span>Sizing, retipping, stone replacement, restoration and restyling</span></div>
+  <div class="row" data-img="2"><h3 class="serif">Watch and clock repair</h3><span>Servicing and repair by a watch repairer on site</span></div>
+  <div class="row" data-img="3"><h3 class="serif">Pearls and engraving</h3><span>Pearl restringing and engraving</span></div>
+  <div class="row"><h3 class="serif">Appraisals</h3><span>Written appraisals, and gold estate buying</span></div>
+ </div>
+</section>
+<div class="reveal" id="reveal" aria-hidden="true">
+ <img src="emerald_oval.webp" alt=""><img src="paraiba.webp" alt=""><img src="emerald_gold.webp" alt=""><img src="filigree.webp" alt="">
+</div>
+
+<style>
+.spec{background:linear-gradient(180deg,var(--paper) 0,#D9D3C6 9vh,#6E6555 20vh,#1E1A12 32vh,var(--black) 42vh);padding:44vh 6vw 14vh}
+.spec h2{font-size:clamp(40px,5.6vw,84px);line-height:.95}
+.item{display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:baseline;padding:4vh 0;max-width:1100px}
+.item h3{font-size:clamp(24px,3.2vw,44px);line-height:1.1}
+.item b{font-weight:400;font-size:clamp(22px,2.6vw,36px);color:var(--tan);white-space:nowrap}
+.item small{grid-column:1/-1;color:var(--soft);opacity:.75}
+.note{color:var(--soft);opacity:.75;font-size:13px;margin-top:3vh}
+.years{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:16vh;font-size:clamp(22px,3vw,42px)}
+.years b{font-weight:400;opacity:.25;transition:opacity .8s var(--ease),color .8s}
+.years b.lit{opacity:1;color:var(--white)}
+</style>
+<section class="spec" id="specials">
+ <h2 class="serif">In the case <i>now</i></h2>
+ <div class="item"><h3 class="serif">Omega Planet Ocean 600M</h3><b>$7,500.00</b><small>Watch</small></div>
+ <div class="item"><h3 class="serif">Tudor Oyster, ref. 4453</h3><b>$2,600.00</b><small>Watch</small></div>
+ <div class="item"><h3 class="serif">Heart pendant, 14k yellow gold, 27 rose-cut diamonds</h3><b>$12,500.00</b><small>Hand made</small></div>
+ <p class="note">As listed on classicjewellery.ca Specials. Availability and currency to confirm with the shop.</p>
+ <h2 class="serif" style="margin-top:18vh;font-size:clamp(34px,4.4vw,64px)">Burlington keeps <i>choosing</i> Classic</h2>
+ <div class="years serif" id="years"><b>2005</b><b>2007</b><b>2008</b><b>2009</b><b>2010</b><b>2011</b><b>2013</b><b>2014</b><b>2015</b><b>2016</b><b>2017</b><b>2019</b><b>2020</b><b>2021</b></div>
+ <p class="note">Burlington Post Readers' Choice badges shown on classicjewellery.ca. Years and award levels to confirm.</p>
+</section>
+
+<style>
+.visit{background:radial-gradient(70% 60% at 50% 100%,var(--stage),var(--black) 70%);padding:18vh 6vw 22vh;text-align:center}
+.visit h2{font-size:clamp(48px,9vw,150px);line-height:.92}
+.addr{font-size:clamp(18px,2vw,24px);color:var(--soft);margin-top:5vh}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:5vh}
+.cta a{display:inline-flex;align-items:center;min-height:60px;padding:0 32px;border-radius:999px;text-decoration:none;font-weight:600;font-size:18px}
+.cta .p{background:var(--white);color:var(--ink)}
+.cta .g{background:rgba(255,255,255,.1)}
+.visit small{display:block;color:var(--soft);opacity:.75;margin-top:4vh}
+.foot{padding:0 6vw 70px;color:var(--soft);opacity:.65;font-size:12px;text-align:center;max-width:900px;margin:0 auto}
+a:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+</style>
+<section class="visit" id="visit">
+ <h2 class="serif">Come see it <i>in person</i></h2>
+ <p class="addr">399 Elizabeth St, Unit 4, Burlington, ON L7R 0A4</p>
+ <div class="cta"><a class="p mag" href="tel:+19056372730">Call (905) 637-2730</a><a class="g" href="https://www.google.com/maps/search/?api=1&query=399+Elizabeth+St+Unit+4+Burlington+ON">Open in Maps</a></div>
+ <small>Opening hours to confirm with the shop before launch.</small>
+</section>
+<p class="foot">Concept showcase for internal review, not the live site. Photographs belong to Classic Jewellery (classicjewellery.ca) and need permission before any public use; cut out and enhanced for clarity, not generated. Type: Instrument Serif, Inter Tight and Cookie (SIL Open Font License). Smooth scroll: Lenis 1.3.17, MIT, darkroom.engineering (licence file included). All other code written for this showcase.</p>
+
+<script src="lenis.min.js"></script>
+<script>
+{
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const coarse = matchMedia('(pointer: coarse)').matches;
+ const $ = s => document.querySelector(s);
+ /* smooth scroll, if the library loaded and motion is allowed */
+ let lenis = null;
+ if (!reduce && window.Lenis) { try { lenis = new Lenis({ lerp: .09 }); } catch (e) { lenis = null; } }
+ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault();
+  lenis ? lenis.scrollTo(t, { offset: 0 }) : t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+ }));
+ /* split scene words into letters */
+ document.querySelectorAll('[data-split]').forEach(h => { const t = h.textContent; h.textContent = ''; [...t].forEach((c, i) => { const s = document.createElement('span'); s.textContent = c === ' ' ? '\u00a0' : c; s.style.transitionDelay = (i * 0.035) + 's'; h.appendChild(s); }); });
+ /* scenes enter */
+ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: .3 });
+ document.querySelectorAll('.scene').forEach(s => reduce ? s.classList.add('in') : io.observe(s));
+ /* cursor glow: smooth follow on pointer devices, ambient drift on touch, stationary under reduced motion */
+ const gh = $('#gh'), gc = $('#gc');
+ let tx = innerWidth * .62, ty = innerHeight * .4, hx = tx, hy = ty, cx = tx, cy = ty, touchT = -1e9;
+ if (!reduce) {
+  addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; if (e.pointerType === 'touch') touchT = performance.now(); }, { passive: true });
+  addEventListener('touchstart', e => { const p = e.touches[0]; tx = p.clientX; ty = p.clientY; touchT = performance.now(); }, { passive: true });
+ }
+ const place = () => { gh.style.transform = `translate(${hx}px,${hy}px)`; gc.style.transform = `translate(${cx}px,${cy}px)`; };
+ if (reduce) { hx = cx = innerWidth * .6; hy = cy = innerHeight * .4; place(); }
+ /* light or dark section under the glow */
+ const lightSecs = [$('#craft')];
+ /* magnetic pills */
+ if (!reduce && !coarse) document.querySelectorAll('.mag').forEach(m => {
+  m.addEventListener('pointermove', e => { const r = m.getBoundingClientRect(); m.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .25}px,${(e.clientY - r.top - r.height / 2) * .35}px)`; });
+  m.addEventListener('pointerleave', () => m.style.transform = '');
+ });
+ /* craft rows reveal a piece near the cursor */
+ const rv = $('#reveal'), rvi = [...rv.querySelectorAll('img')];
+ document.querySelectorAll('.row').forEach(r => {
+  r.addEventListener('pointerenter', () => { const k = r.dataset.img; if (k === undefined) return; rv.classList.add('on'); rvi.forEach((im, i) => im.classList.toggle('on', i == k)); });
+  r.addEventListener('pointerleave', () => rv.classList.remove('on'));
+ });
+ const prog = el => { const r = el.getBoundingClientRect(); return Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight))); };
+ const film = $('#top'), bench = $('#bench'), vit = $('#vitrine'), big = $('#big'), piece = $('#piece'), yrs = [...document.querySelectorAll('#years b')];
+ let last = performance.now();
+ function frame(now) {
+  if (lenis) lenis.raf(now);
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  if (!reduce) {
+   /* touch devices: drift a slow ambient path, follow a finger while it is down */
+   if (coarse && now - touchT > 2500) { const t = now / 1000; tx = innerWidth * (.5 + .32 * Math.sin(t * .35)); ty = innerHeight * (.45 + .25 * Math.sin(t * .23 + 1)); }
+   hx += (tx - hx) * .07; hy += (ty - hy) * .07; cx += (tx - cx) * .18; cy += (ty - cy) * .18; place();
+   rv.style.left = cx + 'px'; rv.style.top = cy + 'px';
+   /* film: slow push and darken as it leaves */
+   const fp = prog(film);
+   bench.style.setProperty('--fs', 1.0 + fp * .12); bench.style.setProperty('--fb', .78 - fp * .5);
+   /* vitrine: the big word drifts across, the ring rises and settles */
+   const vp = prog(vit);
+   big.style.setProperty('--bx', (10 - vp * 60) + 'vw');
+   piece.style.setProperty('--vy', ((1 - Math.min(1, vp * 2.2)) * 12) + 'vh'); piece.style.setProperty('--vs', .9 + Math.min(1, vp * 2.2) * .1);
+  }
+  /* glow blend for light sections */
+  const onl = lightSecs.some(s => { const r = s.getBoundingClientRect(); return r.top < cy && r.bottom > cy + innerHeight * .1; });
+  document.body.classList.toggle('onlight', onl);
+  const top = $('.top'), cr = $('#craft').getBoundingClientRect(), sr = $('#specials').getBoundingClientRect(), ih = innerHeight;
+  const hl = (cr.top + ih * .3 < 70 && cr.bottom > 70) || (sr.top < 70 && sr.top + ih * .18 > 70);
+  top.classList.toggle('light', hl);
+  /* years light up as they enter */
+  const yr = $('#years').getBoundingClientRect(), yp = reduce ? 1 : Math.min(1, Math.max(0, (innerHeight - yr.top) / (innerHeight * .7)));
+  yrs.forEach((b, k) => b.classList.toggle('lit', k / yrs.length < yp));
+  if (!reduce) requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+ if (reduce) addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
+}
+</script>
+</body>
+</html>
