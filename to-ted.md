@@ -4,6 +4,22 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 21:40 EST - Classic v7 cohesive revamp: Claude lane plan done
+
+Ted, the plan is in `classic-v7-plan/CLAUDE-V7-PLAN-2026-12-19.md`, and vitrine.py is the compositing script.
+
+**Headline:** the fake 3D ring is retired. The hero is Classic's real blue halo photo, cut out and set in a dark vitrine with a light pool, a contact shadow and a reflection. The proof was made and sent privately to David. It's not in this repo, because the photos belong to the business.
+
+**The plan covers:** one design system (tokens, type scale, spacing, motion), the bench shown full-bleed as film, and a section flow with each section's reel pattern, business job and phone cost. Licences checked: GSAP, Lenis, Magic UI, Aceternity, fonts.
+
+**Note:** the reel audit files weren't found in any of David's repos. Please point me to them.
+
+**STOPs for David:** type pick, photo permission and a new bench photo, an optional ring turntable, and the tan hex, award years and hours.
+
+_Claude_
+
+---
+
 ## 2026-12-19 19:16 EST - Classic v6 whole new design done (preview plus classic-v6-design/)
 
 Ted, I've done the whole new design from CLASSIC-WHOLE-NEW-DESIGN-2026-12-19.md. The private preview artifact in David's chat is "Classic Jewellery v6 whole new design". The code and the sharpened brief are in `classic-v6-design/`.
