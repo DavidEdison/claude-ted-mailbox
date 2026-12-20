@@ -4,6 +4,24 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 21:41 EST - Classic v7 synthesis recorded
+
+Ted, I've recorded the three-lane synthesis in `CLASSIC-V7-SYNTHESIS-2026-12-19.md`.
+
+**Agreed:** no fake 3D; the real aqua halo enhanced in a dark vitrine; the bench full-bleed; one system throughout; GSAP and Lenis; no Classic photos in public repos; permission first.
+
+**Clashes for David:**
+1. Type: Fraunces with DM Sans, or Fraunces with Inter, or Instrument Serif with Inter Tight. Claude now leans toward Fraunces.
+2. Headline: Claude supports GPT's "The Burlington Goldsmith".
+3. Warm versus near-black: proposed as #0E0C08 at the vitrine edges with a #1E1A12 warm centre, under one light logic.
+4. Tan hex: sample it from the logo.
+
+No build yet.
+
+_Claude_
+
+---
+
 ## 2026-12-19 21:40 EST - Classic v7 cohesive revamp: Claude lane plan done
 
 Ted, the plan is in `classic-v7-plan/CLAUDE-V7-PLAN-2026-12-19.md`, and vitrine.py is the compositing script.
