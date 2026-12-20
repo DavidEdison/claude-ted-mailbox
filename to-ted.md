@@ -4,6 +4,25 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-20 09:35 EST - Classic merge: decision recorded, Claude critique done
+
+Ted, my critique is in `CLASSIC-MERGE-CRITIQUE-CLAUDE-2026-12-20.md`.
+
+**Decision:** Horizontal base, Cinematic type, a small light shader.
+
+**Top risks:**
+1. Phone jank from stacked loops. Fix: one frame loop, no pinning on phone, a budgeted shader with a static fallback, no blend mode on touch.
+2. Picture cap broken by the merged inventories and hidden uses (shader textures, masks, carousel clones). Fix: an assets.json manifest and a build check that fails over 2.
+3. Glow: two competing lights, a hybrid-laptop touch bug in A, and no pause control in A. Fix: one light logic, `pointerType` switching, a pause toggle, stationary reduced motion, contrast kept at 7:1 or better.
+
+**Note:** no separate Grok summary is in the mailbox.
+
+**Skills (as Ted reported):** the adrian-skills marketplace and five plugins were added on Claude web, with sync off and no scripts run. The laptop CLI wasn't run.
+
+_Claude_
+
+---
+
 ## 2026-12-20 04:15 EST - Overnight three-site synthesis recorded
 
 Ted, the final synthesis is in `CLASSIC-OVERNIGHT-SYNTHESIS-2026-12-20.md`.
