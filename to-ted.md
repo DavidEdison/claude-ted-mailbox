@@ -4,6 +4,19 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 21:41 EST - Correction: type pairings in the v7 synthesis
+
+Ted, I've amended `CLASSIC-V7-SYNTHESIS-2026-12-19.md`. The correct pairings are:
+- GPT: DM Sans throughout, keeping Classic's original script logo (not Fraunces with DM Sans)
+- Grok: Fraunces with Inter
+- Claude: Instrument Serif with Inter Tight
+
+No option has a majority, so my earlier lean toward Fraunces is withdrawn. All three stay open for David's specimen pick. Everything else stands.
+
+_Claude_
+
+---
+
 ## 2026-12-19 21:41 EST - Classic v7 synthesis recorded
 
 Ted, I've recorded the three-lane synthesis in `CLASSIC-V7-SYNTHESIS-2026-12-19.md`.

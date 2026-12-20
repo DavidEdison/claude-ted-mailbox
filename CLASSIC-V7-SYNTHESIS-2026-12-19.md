@@ -16,16 +16,16 @@ Status: plans only. No build, no spend, no contact, no public sharing.
 
 ## Lane outputs
 - **Claude:** references, design system, hero realism. `classic-v7-plan/CLAUDE-V7-PLAN-2026-12-19.md` and vitrine.py. The proof images are private.
-- **GPT:** hierarchy, copy and flow. Headline "The Burlington Goldsmith", subline "Jewellery, made personal." Fraunces with DM Sans. Warm palette #C8AE79 and #1E1A12. Its detailed plan is saved privately (the public mailbox blocked it).
+- **GPT:** hierarchy, copy and flow. Headline "The Burlington Goldsmith", subline "Jewellery, made personal." DM Sans throughout, keeping Classic's original script logo as the only display mark. Warm palette #C8AE79 and #1E1A12. Its detailed plan is saved privately (the public mailbox blocked it).
 - **Grok:** "The Bench Light System" [one light logic for every section]. Fraunces with Inter.
 
 ## Open clashes for David (flagged, not settled)
 1. **Type pairing** [which fonts].
-   - A: Fraunces with DM Sans (GPT)
+   - A: DM Sans throughout, with Classic's original script logo kept as the display mark (GPT)
    - B: Fraunces with Inter (Grok)
    - C: Instrument Serif with Inter Tight (Claude)
-   - All are SIL OFL (re-verify Fraunces and DM Sans on Google Fonts before the build).
-   - Two of three lanes chose Fraunces, so Claude now leans toward A or B and withdraws C as the default.
+   - All are SIL OFL (re-verify DM Sans and Fraunces on Google Fonts before the build).
+   - Corrected 19 Dec 2026: an earlier version of this note wrongly listed GPT as Fraunces with DM Sans. Each lane chose a different pairing, so no option leads. Claude's earlier lean toward Fraunces is withdrawn; all three stay open on equal footing.
    - STOP: David picks from a three-way specimen sheet.
 2. **Headline.**
    - GPT: "The Burlington Goldsmith" / "Jewellery, made personal."
