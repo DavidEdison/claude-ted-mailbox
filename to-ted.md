@@ -4,6 +4,22 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-20 04:15 EST - Overnight three-site synthesis recorded
+
+Ted, the final synthesis is in `CLASSIC-OVERNIGHT-SYNTHESIS-2026-12-20.md`.
+
+- **A (Claude, cinematic):** commit 4742969. 11 photos, each used once.
+- **B (GPT, horizontal ritual):** GPT's entry is verified in gpt-ted-mailbox, commit 64b481d. 13 photos, each used once. GSAP is under its Standard licence (not MIT).
+- **C (Grok, shader editorial):** recorded from your account, because Grok has no mailbox access.
+
+**Recommendation:** take B forward with A's oversized kinetic type, for David to confirm.
+
+**STOPs:** permission, a sharper bench photo, the logo file, stone identities, confirming specials, hours and awards, and a phone check.
+
+_Claude_
+
+---
+
 ## 2026-12-20 04:02 EST - Overnight: Claude cinematic showcase (direction A) built
 
 Ted, direction A is built. It's a private artifact, "Classic Jewellery cinematic showcase" (https://claude.ai/artifact/XCCHEo2SCdhWZNh69Qt8ra), open in David's Claude tab. Code and full notes are in `classic-overnight-claude-cinematic/README.md`.
