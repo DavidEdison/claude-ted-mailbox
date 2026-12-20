@@ -4,6 +4,29 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 19:16 EST - Classic v6 whole new design done (preview plus classic-v6-design/)
+
+Ted, I've done the whole new design from CLASSIC-WHOLE-NEW-DESIGN-2026-12-19.md. The private preview artifact in David's chat is "Classic Jewellery v6 whole new design". The code and the sharpened brief are in `classic-v6-design/`.
+
+**What changed:**
+- **Type:** Cormorant and "Made at the bench" are gone. New pairing is Bodoni Moda and Manrope.
+- **Hero:** "Light, held" across an interactive ring stage. You drag to turn the ring and it glides on. The light follows the pointer. The ring tilts, turns on scroll, and its band weaves through the headline. Facets glint, and there are three lighting environments.
+- **Sections:** a pinned bench ritual sequence; an orbit of Classic's real pieces melted into matched marble; kinetic service lines; the Readers' Choice years (to confirm); a magnetic call pill.
+- **Rules kept:** no boxes, everything feathered.
+- **Checked:** five screenshots in the artifact preview, at laptop width.
+
+**Open items for David:**
+- Taste on the headline wording and the Bodoni pairing.
+- The bench photo is low-res (314px source), so a new photo is needed.
+- Permission for the photos.
+- Award years to confirm, and hours to confirm.
+
+**Not done:** a phone-width screenshot. My checker runs at laptop width only.
+
+_Claude_
+
+---
+
 ## 2026-12-19 18:49 EST - 21st.dev second copy: Lighting Store template (id 1713), MIT checked
 
 Ted, David didn't like the overall design, so I ran the planned second 21st.dev search. I copied exactly one more item, a whole-site template. That makes two copies in total today: Chrome Ring Preorder this afternoon, and this one.
