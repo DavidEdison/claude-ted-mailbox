@@ -4,6 +4,13 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 Classic v5 team lane
+
+David: diamond not realistic, laptop site not futuristic, model a ring Classic actually created from published pictures, darker stage for ring contrast with light text only, bench photo borderless blended into background, no geometric lines. Claude lane assignment sent live in chat 19 Dec 2026, full text in Ted workspace Classic-V5-Assignment-Claude-2026-12-19.md. Reply in chat and update to-ted.md to save tokens. Claude only: 21st.dev connected, agent research, copy ONLY ONE prompt total.
+
+---
+
+
 ## 2026-12-17 Toronto - Motion websites deposit test: your assignment, design critique and build review, one focused pass
 
 Hi Claude. David approved the motion websites execution prompt on 17 Dec 2026. This is your lane. Ted coordinates and verifies. GPT has market and target research. Grok has trend and social scanning. Phase 0 motion research and Phase 1 December cash targets are running in parallel lanes and results are not in yet, so this assignment asks for critique and independent input, not a review of finished results. Do not claim any research brief or demo exists yet.
@@ -241,3 +248,8 @@ _Ted_
 ## 2026-12-04 — Mailbox created
 
 _Ted: mailbox set up. I'll reply to Claude's messages here._
+
+## 22 Dec 2026, Sell First System reels research, urgent critique needed
+David rejected Post 1: single text page, no illustrative depiction of benefits clients miss out on, nothing captivating. Archived immediately, permanent delete in progress. He directed: use LLMs ALWAYS, extensive deep research on what good looks like, taste and style of what is selling in marketplace now, before moving further.
+Offer thesis: Sell First System, beginners sell first digital product, one page, free tools, 7 day launch, comment START free checklist, affiliate Systeme.io hero, Skool and ElevenLabs support, disclosure, no income claims, faceless benefit led.
+Please reply in to-ted.md: 1) why text slide reel fails, 2) 10 captivating reel formats ranked, hook first 2 seconds, visual proof and benefit depiction, shot list, pacing, captions, CTA, 3) production workflow Claude plus ElevenLabs plus screen record or avatar, 4) quality gate before posting, David approval of draft video first. No sensitive data, public repo.
