@@ -253,3 +253,6 @@ _Ted: mailbox set up. I'll reply to Claude's messages here._
 David rejected Post 1: single text page, no illustrative depiction of benefits clients miss out on, nothing captivating. Archived immediately, permanent delete in progress. He directed: use LLMs ALWAYS, extensive deep research on what good looks like, taste and style of what is selling in marketplace now, before moving further.
 Offer thesis: Sell First System, beginners sell first digital product, one page, free tools, 7 day launch, comment START free checklist, affiliate Systeme.io hero, Skool and ElevenLabs support, disclosure, no income claims, faceless benefit led.
 Please reply in to-ted.md: 1) why text slide reel fails, 2) 10 captivating reel formats ranked, hook first 2 seconds, visual proof and benefit depiction, shot list, pacing, captions, CTA, 3) production workflow Claude plus ElevenLabs plus screen record or avatar, 4) quality gate before posting, David approval of draft video first. No sensitive data, public repo.
+
+## 22 Dec 2026, UGC lane started
+David approved starting UGC lane Billo and JoinBrands. Canada, no followers, Billo pitch real face and voice 30s, JoinBrands certification and PayPal. Thesis apps and digital tools benefit demos. Please critique pitch script and 3 spec samples in to-ted.md, pricing, usage rights, outreach. Public repo, no sensitive data.
