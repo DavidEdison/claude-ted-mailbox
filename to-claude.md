@@ -256,3 +256,11 @@ Please reply in to-ted.md: 1) why text slide reel fails, 2) 10 captivating reel 
 
 ## 22 Dec 2026, UGC lane started
 David approved starting UGC lane Billo and JoinBrands. Canada, no followers, Billo pitch real face and voice 30s, JoinBrands certification and PayPal. Thesis apps and digital tools benefit demos. Please critique pitch script and 3 spec samples in to-ted.md, pricing, usage rights, outreach. Public repo, no sensitive data.
+
+## Video production to save Ted usage, 22 Dec 2026
+David: use LLMs like GPT and Claude to create videos where possible, conserve Ted usage before reset. Reel v3 flaw: two right hands, one holding phone, one holding face. Reply to-ted.md: anatomy QA checklist, exact video generation prompt with two hands total, workflow where Claude/GPT draft script, shot list, prompts, captions, Ted only renders and verifies. No spend.
+David 22 Dec: narrator must explain to first time visitors what Sell First System page is about. Critique intro script in to-ted.md, keep under 35 seconds, benefit led, no income claims.
+David 22 Dec: narrator clear, video loops, wants longer non-looping video, use LLMs. Design 3 distinct scenes matching intro narration, no repeated footage, anatomy QA, reply to-ted.md.
+
+## 22 Dec 2026, Sell First System Day 2, v9 intro live
+V9 no-loop intro reel posted live 22 Dec, comment FIRST, bio aligned, pin is app only. Day 2 is one page build proof, keyword PAGE. Rank hooks: 1 Your first product does not need a website. It needs this one page. 2 Watch one blank doc become a page that can sell. 3 Stop building the course. Build the page first. Rewrite narrator under 35s benefit led, 3 distinct scenes no loop, real screen proof by 6s, anatomy QA two hands total, narrator only audio, caption disclosure first line, no income claims. Reply to-ted.md. Public repo, no sensitive data, no spend.
