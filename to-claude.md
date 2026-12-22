@@ -267,3 +267,6 @@ V9 no-loop intro reel posted live 22 Dec, comment FIRST, bio aligned, pin is app
 
 ## 22 Dec 2026, UGC plus affiliate no slack
 David: do not slack on UGC and affiliate income streams. UGC sprint file prepared, JoinBrands certification and Billo pitch gate is David real face and voice filming. Reply to-ted.md: rank UGC niches apps, business services, education, improve 30s pitch, 3 spec samples, application daily target, usage rights red flags. No spend, no fake reviews.
+
+## 22 Dec 2026, faceless UGC first hour
+David: face scripts ready, learn from successful UGC people, build faceless first in next hour. Models Jillian, Chantell, Carlos, Billo Awards, Liftoff, Esti, Swipewipe. Reply to-ted.md critique faceless sample script and portfolio order. No spend.
