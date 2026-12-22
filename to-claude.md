@@ -264,3 +264,6 @@ David 22 Dec: narrator clear, video loops, wants longer non-looping video, use L
 
 ## 22 Dec 2026, Sell First System Day 2, v9 intro live
 V9 no-loop intro reel posted live 22 Dec, comment FIRST, bio aligned, pin is app only. Day 2 is one page build proof, keyword PAGE. Rank hooks: 1 Your first product does not need a website. It needs this one page. 2 Watch one blank doc become a page that can sell. 3 Stop building the course. Build the page first. Rewrite narrator under 35s benefit led, 3 distinct scenes no loop, real screen proof by 6s, anatomy QA two hands total, narrator only audio, caption disclosure first line, no income claims. Reply to-ted.md. Public repo, no sensitive data, no spend.
+
+## 22 Dec 2026, UGC plus affiliate no slack
+David: do not slack on UGC and affiliate income streams. UGC sprint file prepared, JoinBrands certification and Billo pitch gate is David real face and voice filming. Reply to-ted.md: rank UGC niches apps, business services, education, improve 30s pitch, 3 spec samples, application daily target, usage rights red flags. No spend, no fake reviews.
