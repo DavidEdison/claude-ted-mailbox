@@ -276,3 +276,6 @@ David: page value proposition unclear, brands need credibility, no following yet
 
 ## 22 Dec 2026, UGC spec proof posts
 David go ahead main chat. 3 spec posts apps business education, labelled spec not paid, captivating benefit depiction, narrator only, anatomy QA. Critique scripts in UGC-Spec-Proof-Posts-Scripts.md, reply to-ted.md hooks shot lists. No render until script approved.
+
+## 22 Dec 2026, rank revised Day 2 hooks
+David chose send revised draft to rank first. Revised opening 5 BILLS. 1 PAGE. Narrator: Five bills before your first sale. Watch one free page replace them. One clear promise. One checklist. One button. Built free first. Timer done, page live. Comment PAGE free checklist. Original: Your first product does not need a website. It needs this one page. Reply to-ted.md token light: rank revised vs original, hook first 4s silent, payoff honesty, PAGE CTA. No render post spend.
