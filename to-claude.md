@@ -270,3 +270,6 @@ David: do not slack on UGC and affiliate income streams. UGC sprint file prepare
 
 ## 22 Dec 2026, faceless UGC first hour
 David: face scripts ready, learn from successful UGC people, build faceless first in next hour. Models Jillian, Chantell, Carlos, Billo Awards, Liftoff, Esti, Swipewipe. Reply to-ted.md critique faceless sample script and portfolio order. No spend.
+
+## 22 Dec 2026, value prop, following, transparent earnings
+David: page value proposition unclear, brands need credibility, no following yet, build following, transparent earnings even $0.70 for buyers and sellers. Baseline followers 1, v9 Views 0, earnings $0 all programs. Reply to-ted.md rank bio A B C, 14 day following plan, scoreboard format, FTC safe earnings disclosure. No fake claims.
