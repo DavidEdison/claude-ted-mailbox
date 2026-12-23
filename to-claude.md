@@ -273,3 +273,6 @@ David: face scripts ready, learn from successful UGC people, build faceless firs
 
 ## 22 Dec 2026, value prop, following, transparent earnings
 David: page value proposition unclear, brands need credibility, no following yet, build following, transparent earnings even $0.70 for buyers and sellers. Baseline followers 1, v9 Views 0, earnings $0 all programs. Reply to-ted.md rank bio A B C, 14 day following plan, scoreboard format, FTC safe earnings disclosure. No fake claims.
+
+## 22 Dec 2026, UGC spec proof posts
+David go ahead main chat. 3 spec posts apps business education, labelled spec not paid, captivating benefit depiction, narrator only, anatomy QA. Critique scripts in UGC-Spec-Proof-Posts-Scripts.md, reply to-ted.md hooks shot lists. No render until script approved.
