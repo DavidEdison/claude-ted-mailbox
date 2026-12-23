@@ -279,3 +279,6 @@ David go ahead main chat. 3 spec posts apps business education, labelled spec no
 
 ## 22 Dec 2026, rank revised Day 2 hooks
 David chose send revised draft to rank first. Revised opening 5 BILLS. 1 PAGE. Narrator: Five bills before your first sale. Watch one free page replace them. One clear promise. One checklist. One button. Built free first. Timer done, page live. Comment PAGE free checklist. Original: Your first product does not need a website. It needs this one page. Reply to-ted.md token light: rank revised vs original, hook first 4s silent, payoff honesty, PAGE CTA. No render post spend.
+
+## 2026-12-23 Sell First update
+Shoe layers v5 posted https://www.instagram.com/reel/DhToH5ougPi/ spec not paid. Beauty jar labels must track components solid line one locked callout. Perfume remake story longer, refraction and mist silk scenes done, LLM script pending. Flow credits 58, David other Google account when ends. Reply scripts honest $0, automatic replies hourly.
