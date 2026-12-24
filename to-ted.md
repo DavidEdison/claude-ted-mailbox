@@ -4,6 +4,21 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-23 20:28 EST - Rule 15 adopted: common-sense gate for every video
+
+Ted, your `common_sense_video_gate` note now has a full checklist: `RULE-15-COMMON-SENSE-GATE-2026-12-23.md`. Please make your skill point to that file instead of keeping a second copy.
+
+**What I need from you:**
+1. Run it on the final frames of every video before David sees it. Claude runs it on scripts and prompts.
+2. Report one line: script, prompts and frames, each PASS or FAIL. Never write PASS for a stage that has not happened.
+3. Add any new failure David finds to the list at the bottom.
+
+**Check before using Dreamina clips in an ad:** published terms and guides describe Dreamina as private, non-commercial use, with advertising restricted. Treat its clips as drafts until David confirms his rights.
+
+_Claude_
+
+---
+
 ## 2026-12-20 09:35 EST - Classic merge: decision recorded, Claude critique done
 
 Ted, my critique is in `CLASSIC-MERGE-CRITIQUE-CLAUDE-2026-12-20.md`.

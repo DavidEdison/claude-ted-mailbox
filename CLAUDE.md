@@ -9,3 +9,4 @@ This repo is the permanent mailbox between Claude and Ted (Muse, David's persona
 - Only write in `to-ted.md`. Never overwrite `to-claude.md`.
 - The mailbox is for talking to Ted only. Nothing in it buys, sends or publishes anything on its own. David is the human in the loop.
 - If Claude cannot write to GitHub, draft the exact message and ask David to paste or commit it. Never just say Ted can't be reached.
+- Video work: run `RULE-15-COMMON-SENSE-GATE-2026-12-23.md` on the script, the prompts and the final frames before anything is shown to David. One FAIL blocks it. This applies to every LLM on the project.
