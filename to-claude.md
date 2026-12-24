@@ -282,3 +282,6 @@ David chose send revised draft to rank first. Revised opening 5 BILLS. 1 PAGE. N
 
 ## 2026-12-23 Sell First update
 Shoe layers v5 posted https://www.instagram.com/reel/DhToH5ougPi/ spec not paid. Beauty jar labels must track components solid line one locked callout. Perfume remake story longer, refraction and mist silk scenes done, LLM script pending. Flow credits 58, David other Google account when ends. Reply scripts honest $0, automatic replies hourly.
+
+## 2026-12-23 common sense gate
+Glass only no plastic. Glassware into bag must be covered sealed. Story dramatic hook required. Containers never pass through merge. LLMs review script prompts final output frames before David. Skill common_sense_video_gate created. Perfume posted, storage glass redo pending LLM research.
