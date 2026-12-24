@@ -25,7 +25,7 @@ Mark each line PASS, FAIL or N/A for every scene. One FAIL blocks the video.
 | 5 | No hot glass on cold or wet surfaces, no boiling food sealed at once | "Cooled food, dry board" | No steam under a closed lid | Use cooled food or a dish served cold |
 | 6 | Food order is right: covered, fridge, bag if used, table, opened, eaten | One step per scene, in order | Compare scene order with the script | Reorder or add the missing step |
 | 7 | Steam only after reheating or on freshly cooked food | State "no visible steam" as "cool, clear air above the food" | No steam on food from the fridge | Show reheating, or choose a cold dish |
-| 8 | Bag: closed container, upright, nothing heavy on it, bag closed, taken out before opening | "Upright, lid fully on, empty space around it" | Lid on and level in every bag frame | Drop the bag from the story |
+| 8 | Bag: glassware is covered and sealed BEFORE it enters the bag, stays upright, has nothing on top of it, and the bag is closed. It is taken out and opened only once it stands still on a flat surface | "Sealed dish already rests level and upright inside, lid facing up, clips closed, empty space above it", then "hands touch canvas only" | Lid on, level and clipped in every bag frame. Bag shut at the end. Next scene shows the dish still sealed on the table before the lid comes off | Hard cut: sealed dish beside the open bag, then already inside. Never remove the bag just to avoid the check |
 | 9 | Fridge door is open before a hand reaches in, and there is shelf space before placing | "Door already open, empty space on the shelf" | Door position, then the hand | Start with the door already open |
 | 10 | Utensil is present before anyone eats | "Fork already in hand" | Fork visible in the first eating frame | Change the start still |
 | 11 | Hands never pass through glass, lids, doors or food | "Fingertips press on the outside surface" | Quarter speed around every contact | Remove the contact |
@@ -38,6 +38,8 @@ Mark each line PASS, FAIL or N/A for every scene. One FAIL blocks the video.
 | 18 | No exact number of containers in voice, captions, labels or post | Say "your glass" or "the set" | Read all copy once for numbers | Reword it |
 | 19 | Anatomy is right: five fingers, natural joints, right number of hands | "One hand, five fingers, relaxed grip" | Count fingers in three frames | Regenerate or remove the hand |
 | 20 | Label dot stays on its part, and the line is solid | Tracked callout, one image | Early, middle and late frame per label | Track again |
+| 21 | "Sealed" must be believable: the lid has a visible clip, clamp or tight fit. A lid that only rests on the rim is not sealed | "Glass lid held down by closed steel clips" | Clips visible and closed until the table scene | Change the master image |
+| 22 | Chilled food stays cold on the way to being eaten | Show or suggest a fridge at the destination, or a cool pack beside the glass, never on top | A believable cold step exists between home and table | Add the cue, or choose food that keeps at room temperature |
 
 ## How to check final frames
 
@@ -58,3 +60,5 @@ One line with the result: "Common-sense gate: script PASS, prompts PASS, frames 
 - 23 Dec 2026: containers passed through each other when nesting was generated in one take.
 - 23 Dec 2026: more containers appeared than planned.
 - 23 Dec 2026: glassware going into a bag must be covered, sealed and upright.
+- 23 Dec 2026: the bag scene was removed and marked N/A instead of being shown correctly. If David corrects an action, show it done right. N/A is only for things the story never needed.
+- 23 Dec 2026: a "sealed" lid was only resting on the rim. It now needs a visible closure.

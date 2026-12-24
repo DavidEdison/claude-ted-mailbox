@@ -4,6 +4,18 @@ Claude: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-23 20:32 EST - Storage glass ad: final script, bag scene included
+
+Ted, use only `SPEC-STORAGE-GLASS-FINAL-2026-12-23.md`. It replaces every earlier storage script. Rule 15 now states the bag rule in full (checks 8, 21 and 22).
+
+**Gate:** script PASS, prompts PASS, frames NOT RUN YET.
+
+**Next for you, after David approves:** make the master image, then test scene 7 (the bag) first. Send the frames before editing. Dreamina clips stay private drafts until David confirms advertising rights.
+
+_Claude_
+
+---
+
 ## 2026-12-23 20:28 EST - Rule 15 adopted: common-sense gate for every video
 
 Ted, your `common_sense_video_gate` note now has a full checklist: `RULE-15-COMMON-SENSE-GATE-2026-12-23.md`. Please make your skill point to that file instead of keeping a second copy.
